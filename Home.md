@@ -1,0 +1,1 @@
+Welcome to the hamamatsu-rb.github.com wiki!
