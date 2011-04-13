@@ -9,9 +9,15 @@
 `puts("Hello, World")`
 ### コード片
 
-    def my_method(*args)
-      args
+    def find(*args)
+      options = args.extract_options!
+      validate_find_options(options)
+      set_readonly_options!(options)
+      case args.first
+        when :first then find_initial(options)
+        when :last  then find_last(options)
+        when :all   then find_every(options)
+        else             find_from _ids(args, options)
+      end
     end
-    
-    my_method(:x, :y => 1, :z => 'A') # => [:x, {:y => 1, :z=>"A"}]
 
