@@ -13,3 +13,8 @@
   * [[第8章 ActiveRecordの中身]]
   * [[第9章 安全なメタプログラミング]]
 * 第3部 付録
+
+## 正誤表
+* [[http://asciimw.jp/info/support/978-4-04-868715-7/errata/]]
+* [[http://d.hatena.ne.jp/rubyco/00000000/1141013325]]
+* [[http://d.hatena.ne.jp/tannz/20101004/1286198940]]
