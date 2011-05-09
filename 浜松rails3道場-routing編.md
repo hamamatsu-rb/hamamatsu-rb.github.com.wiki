@@ -1,4 +1,4 @@
-浜松Rails3道場とは、浜松のRubyist達へ習うより慣れろ方式でRails3のツボを伝える試みである。
+浜松Rails3道場とは、習うより慣れろ方式で、Rails3のツボを浜松のRubyist達へ伝える試みである。
 
 ## Routing編
 
