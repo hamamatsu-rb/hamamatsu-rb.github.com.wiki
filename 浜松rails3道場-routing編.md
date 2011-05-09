@@ -5,7 +5,8 @@
 ### 参考
 
 * [[Ruby on Rails Guides: Rails Routing from the Outside In|http://guides.rubyonrails.org/routing.html]]
-* [[ActionDispatch::Routing|http://api.rubyonrails.org/classes/ActionDispatch/Routing.html]]
+* [[Ruby on Rails Documentation|http://api.rubyonrails.org/]]
+  * [[ActionDispatch::Routing|http://api.rubyonrails.org/classes/ActionDispatch/Routing.html]]
 
 ### Routingとは
 
