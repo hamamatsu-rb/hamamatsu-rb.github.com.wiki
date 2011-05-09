@@ -10,7 +10,7 @@
 
 ### Routingとは
 
-HTTPリクエストを基に、コントローラーおよびアクションを呼び出す仕組み。
+HTTPリクエスト(URL、メソッド)を基に、コントローラーおよびアクションを呼び出す仕組み。
 
 The routing module provides URL rewriting in native Ruby. It’s a way to redirect incoming requests to controllers and actions. (Ruby on Rails Documentation|ctionDispatch::Routing)
 
