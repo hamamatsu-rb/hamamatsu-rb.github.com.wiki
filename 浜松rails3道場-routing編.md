@@ -22,7 +22,7 @@ The routing module provides URL rewriting in native Ruby. It’s a way to redire
 
 ### Routingの確認
 
-* アプリケーションを起動しブラウザで確認する。
+* アプリケーションを起動しブラウザで確認
 * rake routes
 * テスト
 
@@ -33,11 +33,28 @@ The routing module provides URL rewriting in native Ruby. It’s a way to redire
 
 ### Default route
 
-...
+```ruby
+match ':controller(/:action(/:id(.:format)))'
+```
 
 ### Named routes
 
-...
+```ruby
+match '/login' => 'accounts#login', :as => 'login'
+
+# Use root as a shorthand to name a route for the root path “/”.
+root :to => 'blogs#index'
+```
+
+### Pretty URLs
+
+```ruby
+match '/articles/:year/:month/:day' => 'articles#find_by_id', :constraints => {
+  :year       => /\d{4}/,
+  :month      => /\d{1,2}/,
+  :day        => /\d{1,2}/
+}
+```
 
 ### Resources
 
