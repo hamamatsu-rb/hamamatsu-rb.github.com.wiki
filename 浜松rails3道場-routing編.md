@@ -10,22 +10,26 @@
 
 ### Routingとは
 
-...
+HTTPリクエストを基に、コントローラーおよびアクションを呼び出す仕組み。
+
+The routing module provides URL rewriting in native Ruby. It’s a way to redirect incoming requests to controllers and actions. (Ruby on Rails Documentation|ctionDispatch::Routing)
 
 ### Routingを使う
 
-* 設定
-* 呼出
+* config/routes.rbで設定する
+* Controllerで使う
+* Viewで使う
 
 ### Routingの確認
 
-* ブラウザで
+* アプリケーションを起動しブラウザで確認する。
 * rake routes
 * テスト
 
 ### Routingのテスト
 
-...
+* assert_routing, assert_recognizes
+* Rspec-2 for Rails-3
 
 ### Default route
 
