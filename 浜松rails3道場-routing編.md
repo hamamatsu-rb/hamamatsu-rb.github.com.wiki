@@ -5,30 +5,57 @@
 ### 参考
 
 * [[Ruby on Rails Guides: Rails Routing from the Outside In|http://guides.rubyonrails.org/routing.html]]
+* [[RailsCasts - #203 Routing in Rails 3|http://railscasts.com/episodes/203-routing-in-rails-3]]
 * [[Ruby on Rails Documentation|http://api.rubyonrails.org/]]
   * [[ActionDispatch::Routing|http://api.rubyonrails.org/classes/ActionDispatch/Routing.html]]
 
+## 前準備
+
+練習用のRailsプロジェクトを作る。参考環境: Ruby 1.9.2, Rails 3.0.7
+
+```sh
+% rails new routing-dojo
+% bundle install
+```
+
 ### Routingとは
 
-HTTPリクエスト(URL、メソッド)を基に、コントローラーおよびアクションを呼び出す仕組み。
+HTTPリクエスト(URL、メソッド)を受け取って、コントローラーのアクションを呼び出す仕組み。また、パスやURLを生成し文字列によるこれらのハードコードを回避することができる。
 
-The routing module provides URL rewriting in native Ruby. It’s a way to redirect incoming requests to controllers and actions. (Ruby on Rails Documentation|ctionDispatch::Routing)
+The Rails router recognizes URLs and dispatches them to a controller’s action. It can also generate paths and URLs, avoiding the need to hardcode strings in your views.(Ruby on Rails Guides)
 
 ### Routingを使う
 
-* config/routes.rbで設定する
-* Controllerで使う
-* Viewで使う
+確認用のコントローラーを生成
+```sh
+rails g controller catalog view
+```
+
+config/routes.rbで設定する
+```ruby
+match 'products/:id' => 'catalog#view'
+```
+
+Viewで使う
+```erb
+# app/views/catalog/view.html.erb
+<%= link_to 'Product: 2', :controller => 'catalog', :action => 'view', :id => 2 %>
+```
+
+Controller内で呼び出す
+```ruby
+redirect_to :controller => 'catalog', :action => 'view', :id => 3
+```
 
 ### Routingの確認
 
-* アプリケーションを起動しブラウザで確認
+* サーバーを起動しブラウザで確認
 * rake routes
 * テスト
 
 ### Routingのテスト
 
-* assert_routing, assert_recognizes
+* assert_generates, assert_recognizes, assert_routing
 * Rspec-2 for Rails-3
 
 ### Default route
