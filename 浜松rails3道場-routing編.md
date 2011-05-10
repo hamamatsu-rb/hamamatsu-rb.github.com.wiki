@@ -78,7 +78,12 @@ url_forなどを使いビューのテストでも検証することができる�
 assert_equal '/products/1', url_for(:controller => 'catalog', :action => 'view', :id => '1')
 ```
 
-参考: Test::Unitの代わりにRSpecを使うと専用のRouting specsが生成される。
+##### 試してみよう！
+* 'products/:id' の productsと:id の部分を変更してみよう。
+* ビューで :controller や :action などのキーをTypoしてみよう。
+
+##### 参考
+Test::Unitの代わりにRSpecを使うと専用のRouting specsが生成される。
 ```ruby
 # spec/routing/catalog_routing.spec
 describe "routing to catalog" do
@@ -102,7 +107,20 @@ match 'products/:id/purchase' => 'catalog#purchase', :as => :purchase
 
 # test/functional/catalog_controller_test.rb
 assert_equal "/products/1/purchase", purchase_path(:id => '1')
+assert_equal "http://test.host/products/2/purchase", purchase_url(:id => 2)
 ```
+
+アプリケーションのrootでは専用のショートカットが使える。
+
+```ruby
+root :to => "welcome#index" # root_path => '/'
+```
+
+##### 試してみよう！
+
+* 'catalog#view' へのRoutingにも名前を付けてみよう。
+* ビューでxxx_path, xxx_url をTypoしてみよう。
+
 
 # Use root as a shorthand to name a route for the root path “/”.
 root :to => 'blogs#index'
