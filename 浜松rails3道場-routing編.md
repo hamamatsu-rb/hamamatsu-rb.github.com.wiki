@@ -123,25 +123,12 @@ root :to => "welcome#index" # root_path => '/'
 
 ### 教訓その1
 
-----
 _名前なきRoute使うべからず！_
-----
 
 ### Default route
 
 ```ruby
 match ':controller(/:action(/:id(.:format)))'
-```
-
-
-### Pretty URLs
-
-```ruby
-match '/articles/:year/:month/:day' => 'articles#find_by_id', :constraints => {
-  :year       => /\d{4}/,
-  :month      => /\d{1,2}/,
-  :day        => /\d{1,2}/
-}
 ```
 
 ### Resources
