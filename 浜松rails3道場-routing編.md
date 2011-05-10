@@ -57,7 +57,21 @@ redirect_to :controller => 'catalog', :action => 'view', :id => 3
 
 ### Routingのテスト
 
-* assert_generates, assert_recognizes, assert_routing
+コントローラーのテスト
+```ruby
+# test/functional/catalog_controller_test.rb
+
+# assert_generates(expected_path, options, defaults={}, extras = {}, message=nil)
+assert_generates "/products/1", :controller => 'catalog', :action => 'view', :id => '1'
+
+# assert_recognizes(expected_options, path, extras={}, message=nil)
+assert_recognizes({ :controller => "catalog", :action => "view", :id => "2" }, "/products/2")
+
+# assert_routing(path, options, defaults={}, extras={}, message=nil)
+assert_routing({ :path => "/products/3", :method => :get },
+               { :controller => "catalog", :action => "view", :id => "3" })
+```
+
 * Rspec-2 for Rails-3
 
 ### Default route
