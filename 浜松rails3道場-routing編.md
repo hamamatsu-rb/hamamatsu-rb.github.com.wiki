@@ -52,8 +52,25 @@ redirect_to :controller => 'catalog', :action => 'view', :id => 3
 ### Routingを確認する
 
 * サーバーを起動しブラウザで確認
-* rake routes
-* テスト
+* rake routes タスクで確認
+* rails console コマンドで確認
+* テストを書いて確認
+
+### コンソールで確認
+
+```sh
+% rake routes
+...
+/products/:id(.:format)          {:controller=>"catalog", :action=>"view"}
+...
+% rails console
+Loading development environment (Rails 3.0.7)
+> r = ActionController::Routing::Routes
+> r.recognize_path '/products/1'
+ => {:controller=>"catalog", :action=>"view", :id=>"1"}
+> r.generate :controller => 'catalog', :action => 'view', :id => '2' 
+ => "/products/2"
+```
 
 ### Routingのテスト
 
