@@ -57,7 +57,7 @@ redirect_to :controller => 'catalog', :action => 'view', :id => 3
 
 ### Routingのテスト
 
-コントローラーのテスト
+Railsのコントローラーのテストでは、Routingをテストするための３種類のビルトインアサーションが用意されている。
 ```ruby
 # test/functional/catalog_controller_test.rb
 
@@ -72,7 +72,41 @@ assert_routing({ :path => "/products/3", :method => :get },
                { :controller => "catalog", :action => "view", :id => "3" })
 ```
 
-* Rspec-2 for Rails-3
+url_forなどを使いビューのテストでも検証することができる。
+```ruby
+# test/unit/helpers/catalog_helper_test.rb
+assert_equal '/products/1', url_for(:controller => 'catalog', :action => 'view', :id => '1')
+```
+
+参考: Test::Unitの代わりにRSpecを使うと専用のRouting specsが生成される。
+```ruby
+# spec/routing/catalog_routing.spec
+describe "routing to catalog" do
+  it "routes /products/:id to catalog#show for id" do
+    { :get => "/products/1" }.should route_to(
+      :controller => "catalog",
+      :action => "view",
+      :id => "1"
+    )
+  end
+end
+```
+
+### Named routes
+
+Routeには名前を付けることができる。
+
+```ruby
+# config/routes.rb
+match 'products/:id/purchase' => 'catalog#purchase', :as => :purchase
+
+# test/functional/catalog_controller_test.rb
+assert_equal "/products/1/purchase", purchase_path(:id => '1')
+```
+
+# Use root as a shorthand to name a route for the root path “/”.
+root :to => 'blogs#index'
+```
 
 ### Default route
 
@@ -80,14 +114,6 @@ assert_routing({ :path => "/products/3", :method => :get },
 match ':controller(/:action(/:id(.:format)))'
 ```
 
-### Named routes
-
-```ruby
-match '/login' => 'accounts#login', :as => 'login'
-
-# Use root as a shorthand to name a route for the root path “/”.
-root :to => 'blogs#index'
-```
 
 ### Pretty URLs
 
