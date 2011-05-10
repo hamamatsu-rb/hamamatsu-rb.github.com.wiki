@@ -121,10 +121,11 @@ root :to => "welcome#index" # root_path => '/'
 * 'catalog#view' へのRoutingにも名前を付けてみよう。
 * ビューでxxx_path, xxx_url をTypoしてみよう。
 
+### 教訓その1
 
-# Use root as a shorthand to name a route for the root path “/”.
-root :to => 'blogs#index'
-```
+----
+_名前なきRoute使うべからず！_
+----
 
 ### Default route
 
