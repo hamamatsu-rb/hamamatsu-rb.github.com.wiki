@@ -125,12 +125,6 @@ root :to => "welcome#index" # root_path => '/'
 
 _名前なきRoute使うべからず！_ 名前付きの方がトラブルが少なく、テストもしやすい。
 
-### Default route
-
-```ruby
-match ':controller(/:action(/:id(.:format)))'
-```
-
 ### Resources
 
 ...
@@ -143,3 +137,8 @@ match ':controller(/:action(/:id(.:format)))'
 
 ...
 
+### Default route
+
+```ruby
+match ':controller(/:action(/:id(.:format)))'
+```
