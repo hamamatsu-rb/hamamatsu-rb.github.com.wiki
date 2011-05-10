@@ -14,6 +14,7 @@
   * Objective-C: iOS開発用DSL - **iPhoneアプリEatwitをよろしくね！**
   * JavaおよびJVM上で動く言語: 生活費獲得用DSL
   * 上記のような目的に特化していなければRubyを使います。Rubyが一番気持ち良く書けるから。
+* サーバーのお守りとかしたくないのでRubyクラウドも速くApp Engine並になってほしい。Herokuは色々と残念。
 * コミュニティ活動は単純に楽しいからやってる。けど、ビジネスにも活かせれば最高。Hamackathonもよろしくね！
 
 ### 私とRuby on Rails
