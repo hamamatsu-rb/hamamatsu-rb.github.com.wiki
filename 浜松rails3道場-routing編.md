@@ -31,8 +31,9 @@ The Rails router recognizes URLs and dispatches them to a controller’s action.
 rails g controller catalog view
 ```
 
-config/routes.rbで設定する
+設定ファイルにrouteを追加する。
 ```ruby
+# config/routes.rb
 match 'products/:id' => 'catalog#view'
 ```
 
