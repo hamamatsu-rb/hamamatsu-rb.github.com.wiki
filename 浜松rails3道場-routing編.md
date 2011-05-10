@@ -38,12 +38,13 @@ match 'products/:id' => 'catalog#view'
 
 Viewで使う
 ```erb
-# app/views/catalog/view.html.erb
+<% # app/views/catalog/view.html.erb %>
 <%= link_to 'Product: 2', :controller => 'catalog', :action => 'view', :id => 2 %>
 ```
 
 Controller内で呼び出す
 ```ruby
+# app/controllers/catalog_controller.rb
 redirect_to :controller => 'catalog', :action => 'view', :id => 3
 ```
 
