@@ -125,6 +125,8 @@ root :to => "welcome#index" # root_path => '/'
 
 _名前なきRoute使うべからず！_
 
+なぜなら、名前付きの方がトラブルが少なく、テストもしやすいから。
+
 ### Default route
 
 ```ruby
