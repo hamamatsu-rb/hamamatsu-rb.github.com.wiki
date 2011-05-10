@@ -9,7 +9,7 @@
 * [[Ruby on Rails Documentation|http://api.rubyonrails.org/]]
   * [[ActionDispatch::Routing|http://api.rubyonrails.org/classes/ActionDispatch/Routing.html]]
 
-## 前準備
+### 前準備
 
 練習用のRailsプロジェクトを作る。参考環境: Ruby 1.9.2, Rails 3.0.7
 
