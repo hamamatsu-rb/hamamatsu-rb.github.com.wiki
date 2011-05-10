@@ -43,13 +43,13 @@ Viewで使う
 <%= link_to 'Product: 2', :controller => 'catalog', :action => 'view', :id => 2 %>
 ```
 
-Controller内で呼び出す
+Controllerで使う
 ```ruby
 # app/controllers/catalog_controller.rb
 redirect_to :controller => 'catalog', :action => 'view', :id => 3
 ```
 
-### Routingの確認
+### Routingを確認する
 
 * サーバーを起動しブラウザで確認
 * rake routes
