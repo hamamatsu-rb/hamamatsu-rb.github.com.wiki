@@ -158,7 +158,7 @@ resources :products
 
 これにより、PruductsControllerの7つのアクションとHTTPリクエストをマッピングする以下のようなRouteが追加される。
 
-| HTTPメソッド | リクエストPath | アクション | 一般的な動作 |
+| **HTTPメソッド** | **リクエストPath** | **アクション** | **一般的な動作** |
 |:-----------|------------:|:------------:|:------------:|
 | GET |	/products	| index | Productのリストを表示する |
 | GET |	/products/new	| new |	新しいProductを追加するためのフォームを表示する |
@@ -168,7 +168,18 @@ resources :products
 |PUT |	/products/:id |	update | 指定されたProductを更新する |
 |DELETE | /products/:id | destroy | 指定されたProductを削除する |
 
-### Paths and URLs
+### Resource RoutingのPathとURL
+
+Resource Routingで追加されたRouteは以下のような名前で呼び出すことができる。
+
+```ruby
+products_path  # => /products
+new_product_path # => /products/new
+edit_product_path(id) # => /photos/:id/edit (for instance, edit_photo_path(10) returns /photos/10/edit)
+product_path(id) # => /photos/:id (for instance, photo_path(10) returns /photos/10)
+```
+
+
 ### Defining Multiple Resources at the Same Time
 ### Singular Resources
 ### Controller Namespaces and Routing
