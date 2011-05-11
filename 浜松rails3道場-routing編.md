@@ -18,7 +18,7 @@
 % bundle install
 ```
 
-### Routingとは
+## Routingとは
 
 HTTPリクエスト(URL、メソッド)を受け取って、コントローラーのアクションを呼び出す仕組み。また、パスやURLを生成し文字列によるこれらのハードコードを回避することができる。
 
@@ -142,9 +142,32 @@ root :to => "welcome#index" # root_path => '/'
 
 _名前なきRoute使うべからず！_ 名前付きの方がトラブルが少なく、テストもしやすい。
 
-## Resource Routing: the Rails Default
-### Resources on the Web
-### CRUD, Verbs, and Actions
+## Resource Routing: the Rails標準
+
+Resource Routingを使うことによって、レストフルなURLを通じてリソースフルなコントローラーにアクセスするためのRouteを素早く宣言できる。index, show, new, edit, create, update, deleteといったリソースを操作するためのお決まりのRouteを幾つも書かなくても、たった1行で済ませることができる。
+
+### Resource Routingの規約
+
+RailsではResource Routingの規約に基づいて、HTTPメソッドとURLをコントローラーのアクションにマッピングする。
+
+まず、設定ファイルに以下のようなRouteを追加する。
+```ruby
+# config/route.rb
+resources :products
+```
+
+これにより、以下のような7つのRouteが追加される。
+
+| Verb | Path | action | used for |
+|:-----------|------------:|:------------:|:------------:|
+| GET |	/photos	| index |	display a list of all photos |
+| GET |	/photos/new	| new |	return an HTML form for creating a new photo |
+|POST |	/photos	| create |	create a new photo |
+|GET |	/photos/:id |	show |	display a specific photo |
+|GET |	/photos/:id/edit |	edit |	return an HTML form for editing a photo |
+|PUT |	/photos/:id |	update |	update a specific photo |
+|DELETE | /photos/:id |	destroy |	delete a specific photo|
+
 ### Paths and URLs
 ### Defining Multiple Resources at the Same Time
 ### Singular Resources
