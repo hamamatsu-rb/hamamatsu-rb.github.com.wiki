@@ -187,7 +187,7 @@ product_path(id) # => /products/:id (例: product_path(10) => /products/10)
 
 _可能なかぎりResource Routingを使うべし！_ 名前付けで悩まなくてすむ。規約により共通の理解が得やすい。Scaffoldがそのまま使える。
 
-### ネームスペース付きのRouting
+### ネームスペース付きのResource Routing
 
 複数のコントローラーを単一のネームスペースに配置したい場合がある。例えば、管理者用に幾つかのリソースフルなコントローラーを Admin::ネームスペースに配置したいとする。つまり、 app/controllers/admin ディレクトリの中にコントローラーを作成した場合は以下のように記述すれば良い。
 
@@ -215,30 +215,39 @@ end
 
 ### ネストしたリソース
 
-It’s common to have resources that are logically children of other resources. For example, suppose your application includes these models:
+アプリケーション内に親子関係を持つ以下のようなモデルがあるとする。
 
- class Magazine < ActiveRecord::Base
-  has_many :ads
+class Products < ActiveRecord::Base
+  has_many :comments
 end
  
-class Ad < ActiveRecord::Base
-  belongs_to :magazine
+class Comment < ActiveRecord::Base
+  belongs_to :product
 end
-Nested routes allow you to capture this relationship in your routing. In this case, you could include this route declaration:
 
- resources :magazines do
-  resources :ads
+Routeをネストするによってこのような関連を設定できる。この場合、以下のようなRoutingを宣言する。
+
+```ruby
+resources :products do
+  resources :comments
 end
-In addition to the routes for magazines, this declaration will also route ads to an AdsController. The ad URLs require a magazine:
+```
 
-Verb	Path	action	used for
-GET	/magazines/1/ads	index	display a list of all ads for a specific magazine
-GET	/magazines/1/ads/new	new	return an HTML form for creating a new ad belonging to a specific magazine
-POST	/magazines/1/ads	create	create a new ad belonging to a specific magazine
-GET	/magazines/1/ads/1	show	display a specific ad belonging to a specific magazine
-GET	/magazines/1/ads/1/edit	edit	return an HTML form for editing an ad belonging to a specific magazine
-PUT	/magazines/1/ads/1	update	update a specific ad belonging to a specific magazine
-DELETE	/magazines/1/ads/1	destroy	delete a specific ad belonging to a specific magazine
+これにより、CommentsControllerとHTTPリクエストをマッピングする以下のようなRouteが追加される。
+
+| **HTTPメソッド** | **リクエストPath** | **アクション** | **ヘルパー** |
+|:-----------|------------:|:------------:|:------------:|
+|GET	|/products/1/comments	|index	 |product_comments_path|
+|GET	|/products/1/comments/new	|new	 |new_product_comment_path|
+|POST	|/products/1/comments	|create	 |product_comments_path|
+|GET	|/products/1/comments/1	|show	 |product_comment_path(id)|
+|GET	|/products/1/comments/1/edit	|edit	 |product_comment_path(id)|
+|PUT	|/products/1/comments/1	|update	 |product_comment_path(id)|
+|DELETE	|//products/1/comments/1	|destroy	| product_comment_path(id) |
+
+### 試してみよう!
+
+* CommentsControllerを追加して動作確認やテストをしてみよう。
 
 ### Creating Paths and URLs From Objects
 ### Adding More RESTful Actions
