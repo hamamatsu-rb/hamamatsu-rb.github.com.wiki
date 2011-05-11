@@ -183,8 +183,14 @@ product_path(id) # => /products/:id (例: product_path(10) => /products/10)
 * Resource Routing によって呼び出される7つのアクションを持つProductsControllerを追加してみよう。
 * 同じリクエストPathを持ち、HTTPメソッドが違うRouteへのリンクをビューに追加してみよう。
 
-### Singular Resources
-### Controller Namespaces and Routing
+### 教訓その2
+
+_可能なかぎりResource Routingを使うべし！_ 名前付けで悩まなくてする。規約により共通の理解が得やすい。Scaffoldがそのまま使える。
+
+### ネームスペース付きのRouting
+
+
+
 ### Nested Resources
 ### Creating Paths and URLs From Objects
 ### Adding More RESTful Actions
