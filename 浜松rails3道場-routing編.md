@@ -85,8 +85,7 @@ assert_generates "/products/1", :controller => 'catalog', :action => 'view', :id
 assert_recognizes({ :controller => "catalog", :action => "view", :id => "2" }, "/products/2")
 
 # assert_routing(path, options, defaults={}, extras={}, message=nil)
-assert_routing({ :path => "/products/3", :method => :get },
-               { :controller => "catalog", :action => "view", :id => "3" })
+assert_routing "/products/3", { :controller => "catalog", :action => "view", :id => "3" }
 ```
 
 url_forなどを使いビューのテストでも検証することができる。
@@ -95,11 +94,11 @@ url_forなどを使いビューのテストでも検証することができる�
 assert_equal '/products/1', url_for(:controller => 'catalog', :action => 'view', :id => '1')
 ```
 
-##### 試してみよう！
+### 試してみよう！
 * 'products/:id' の productsと:id の部分を変更してみよう。
 * ビューで :controller や :action などのキーをTypoしてみよう。
 
-##### 参考
+### 参考
 Test::Unitの代わりにRSpecを使うと専用のRouting specsが生成される。
 ```ruby
 # spec/routing/catalog_routing.spec
@@ -133,7 +132,7 @@ assert_equal "http://test.host/products/2/purchase", purchase_url(:id => 2)
 root :to => "welcome#index" # root_path => '/'
 ```
 
-##### 試してみよう！
+### 試してみよう！
 
 * 'catalog#view' へのRoutingにも名前を付けてみよう。
 * ビューでxxx_path, xxx_url をTypoしてみよう。
@@ -179,8 +178,11 @@ edit_product_path(id) # => /photos/:id/edit (for instance, edit_photo_path(10) r
 product_path(id) # => /photos/:id (for instance, photo_path(10) returns /photos/10)
 ```
 
+### 試してみよう!
 
-### Defining Multiple Resources at the Same Time
+* Resource Routing によって呼び出される7つのアクションを持つProductsControllerを追加してみよう。
+* 同じリクエストPathを持ち、HTTPメソッドが違うRouteはどうやって呼び出すのか考えよう。
+
 ### Singular Resources
 ### Controller Namespaces and Routing
 ### Nested Resources
