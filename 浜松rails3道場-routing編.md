@@ -185,11 +185,29 @@ product_path(id) # => /products/:id (例: product_path(10) => /products/10)
 
 ### 教訓その2
 
-_可能なかぎりResource Routingを使うべし！_ 名前付けで悩まなくてする。規約により共通の理解が得やすい。Scaffoldがそのまま使える。
+_可能なかぎりResource Routingを使うべし！_ 名前付けで悩まなくてすむ。規約により共通の理解が得やすい。Scaffoldがそのまま使える。
 
 ### ネームスペース付きのRouting
 
+複数のコントローラーを単一のネームスペースに配置したい場合がある。例えば、管理者用に幾つかのリソースフルなコントローラーを Admin::ネームスペースに配置したいとする。つまり、 app/controllers/admin ディレクトリの中にコントローラーを作成した場合は以下のように記述すれば良い。
 
+```ruby
+namespace :admin do
+  resources :products
+end
+```
+
+これにより、以下のようなRouteが追加される。
+
+| **HTTPメソッド** | **リクエストPath** | **アクション** | **ヘルパー** |
+|:-----------|------------:|:------------:|:------------:|
+|GET	|/admin/posts	|index	 |admin_posts_path|
+|GET	|/admin/posts/new	|new	 |new_admin_posts_path|
+|POST	|/admin/posts	|create	 |admin_posts_path|
+|GET	|/admin/posts/1	|show	 |admin_post_path(id)|
+|GET	|/admin/posts/1/edit	|edit	 |edit_admin_post_path(id)|
+|PUT	|/admin/posts/1	|update	 |admin_post_path(id)|
+|DELETE	|/admin/posts/1	|destroy	| admin_post_path(id)|
 
 ### Nested Resources
 ### Creating Paths and URLs From Objects
