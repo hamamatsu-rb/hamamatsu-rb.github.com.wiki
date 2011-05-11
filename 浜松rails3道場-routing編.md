@@ -217,13 +217,17 @@ end
 
 アプリケーション内に親子関係を持つ以下のようなモデルがあるとする。
 
+```ruby
 class Products < ActiveRecord::Base
   has_many :comments
 end
- 
+```
+
+```ruby
 class Comment < ActiveRecord::Base
   belongs_to :product
 end
+```
 
 Routeをネストするによってこのような関連を設定できる。この場合、以下のようなRoutingを宣言する。
 
@@ -237,13 +241,13 @@ end
 
 | **HTTPメソッド** | **リクエストPath** | **アクション** | **ヘルパー** |
 |:-----------|------------:|:------------:|:------------:|
-|GET	|/products/1/comments	|index	 |product_comments_path|
-|GET	|/products/1/comments/new	|new	 |new_product_comment_path|
-|POST	|/products/1/comments	|create	 |product_comments_path|
-|GET	|/products/1/comments/1	|show	 |product_comment_path(id)|
-|GET	|/products/1/comments/1/edit	|edit	 |product_comment_path(id)|
-|PUT	|/products/1/comments/1	|update	 |product_comment_path(id)|
-|DELETE	|/products/1/comments/1	|destroy	| product_comment_path(id) |
+|GET	|/products/1/comments	|index	 |product_comments_path(product_id)|
+|GET	|/products/1/comments/new	|new	 |new_product_comment_path(product_id)|
+|POST	|/products/1/comments	|create	 |product_comments_path(product_id)|
+|GET	|/products/1/comments/1	|show	 |product_comment_path(product_id, comment_id)|
+|GET	|/products/1/comments/1/edit	|edit	 |product_comment_path(product_id, comment_id)|
+|PUT	|/products/1/comments/1	|update	 |product_comment_path(product_id, comment_id)|
+|DELETE	|/products/1/comments/1	|destroy	| product_comment_path(product_id, comment_id) |
 
 ### 試してみよう!
 
@@ -252,58 +256,78 @@ end
 ### パスやURLをモデルオブジェクトから作る
 
 Resource Routingを使うとヘルパーのオプションパラメータとしてidを渡す代わりに、モデルのオブジェクト自体を渡すことができます。
-
+```erb
 <%= link_to "Comment details", procuct_comment_path(@product, @comment) %>
-You can also use url_for with a set of objects, and Rails will automatically determine which route you want:
+```
 
- <%= link_to "Ad details", url_for(@magazine, @ad) %>
-In this case, Rails will see that @magazine is a Magazine and @ad is an Ad and will therefore use the magazine_ad_path helper. In helpers like link_to, you can specify just the object in place of the full url_for call:
+url_forに同じオブジェクトを渡せば、Railsは自動的にRouteを判別してヘルパーを見つけてくれる。
+```erb
+<%= link_to "Comment details", url_for(@product, @comment) %>
+```
 
- <%= link_to "Ad details", [@magazine, @ad] %>
-If you wanted to link to just a magazine, you could leave out the Array:
+さらに、link_to ヘルパーではオブジェクトを渡すだけで url_for を呼ぶことができる。
 
- <%= link_to "Magazine details", @magazine %>
-This allows you to treat instances of your models as URLs, and is a key advantage to using the resourceful style.
+```erb
+<%= link_to "Comment details", [@product, @comment] %>
+```
 
-### Adding More RESTful Actions
+もしProductにリンクしたいだけであれば配列も不要である。
 
-You are not limited to the seven routes that RESTful routing creates by default. If you like, you may add additional routes that apply to the collection or individual members of the collection.
+<%= link_to "Product details", @product %>
 
-2.9.1 Adding Member Routes
+### RESTfulなアクションを追加する
 
-To add a member route, just add a member block into the resource block:
+RESTfulなRoutingを使っているからといって標準の規約に縛られることはない。もし望むのであれば、リソースのコレクションや単一のリソース対応するRouteを追加することができる。
 
- resources :photos do
+### Member Routeの追加
+
+Member Routeは単一のリソースにアクセスするRouteである。追加したければ、 resources ブロックに member ブロックを追加する。
+
+```ruby
+resources :products do
   member do
-    get 'preview'
+    get 'short'
+    post 'toggle'
   end
 end
-This will recognize /photos/1/preview with GET, and route to the preview action of PhotosController. It will also create the preview_photo_url and preview_photo_path helpers.
+```
 
-Within the block of member routes, each route name specifies the HTTP verb that it will recognize. You can use get, put, post, or delete here. If you don’t have multiple member routes, you can also pass :on to a route, eliminating the block:
+これらのRouteは例えば、 ```GET /products/1/short``` はProductsController#show にマッピングされる。 それと同時に short_product_url(id) や toggle_product_path(id) ヘルパーも生成される。
 
- resources :photos do
-  get 'preview', :on => :member
+memberブロックを使わずに個々のRouteでHTTPメソッドを指定して認識させることもできる。
+
+```ruby
+resources :products do
+  get 'short', :on => :member
+  post 'toggle', :on => :member
 end
-2.9.2 Adding Collection Routes
+```
 
-To add a route to the collection:
+### Collection Routeの追加
 
- resources :photos do
+Collection RouteはリソースのコレクションにアクセスするRouteである。追加したければ、 resources ブロックに collection ブロックを追加する。
+
+```ruby
+resources :products do
   collection do
-    get 'search'
+    get 'sold'
   end
 end
-This will enable Rails to recognize paths such as /photos/search with GET, and route to the search action of PhotosController. It will also create the search_photos_url and search_photos_path route helpers.
+```
 
-Just as with member routes, you can pass :on to a route:
+このRouteは、 ```GET /products/sold``` がProductsController#sold にマッピングされる。 それと同時に sold_products_url や sold_products_path ヘルパーも生成される。
 
- resources :photos do
-  get 'search', :on => :collection
+collectionブロックを使わずに :on オプションでHTTPメソッドを指定することもできる。
+
+```ruby
+resources :products do
+  get 'sold', :on => :collection
 end
-2.9.3 A Note of Caution
 
-If you find yourself adding many extra actions to a resourceful route, it’s time to stop and ask yourself whether you’re disguising the presence of another resource.
+### 試してみよう!
+
+* Admin::ProductsController#short を呼び出す Member Route を設定してみよう。
+* CommentsController#search を呼び出す Collection Routeを 設定してみよう。
 
 ## Customizing Resourceful Routes
 ### Specifying a Controller to Use
