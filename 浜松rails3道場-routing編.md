@@ -250,7 +250,65 @@ end
 * CommentsControllerを追加して動作確認やテストをしてみよう。
 
 ### Creating Paths and URLs From Objects
+
+In addition to using the routing helpers, Rails can also create paths and URLs from an array of parameters. For example, suppose you have this set of routes:
+
+ resources :magazines do
+  resources :ads
+end
+When using magazine_ad_path, you can pass in instances of Magazine and Ad instead of the numeric IDs.
+
+ <%= link_to "Ad details", magazine_ad_path(@magazine, @ad) %>
+You can also use url_for with a set of objects, and Rails will automatically determine which route you want:
+
+ <%= link_to "Ad details", url_for(@magazine, @ad) %>
+In this case, Rails will see that @magazine is a Magazine and @ad is an Ad and will therefore use the magazine_ad_path helper. In helpers like link_to, you can specify just the object in place of the full url_for call:
+
+ <%= link_to "Ad details", [@magazine, @ad] %>
+If you wanted to link to just a magazine, you could leave out the Array:
+
+ <%= link_to "Magazine details", @magazine %>
+This allows you to treat instances of your models as URLs, and is a key advantage to using the resourceful style.
+
 ### Adding More RESTful Actions
+
+You are not limited to the seven routes that RESTful routing creates by default. If you like, you may add additional routes that apply to the collection or individual members of the collection.
+
+2.9.1 Adding Member Routes
+
+To add a member route, just add a member block into the resource block:
+
+ resources :photos do
+  member do
+    get 'preview'
+  end
+end
+This will recognize /photos/1/preview with GET, and route to the preview action of PhotosController. It will also create the preview_photo_url and preview_photo_path helpers.
+
+Within the block of member routes, each route name specifies the HTTP verb that it will recognize. You can use get, put, post, or delete here. If you don’t have multiple member routes, you can also pass :on to a route, eliminating the block:
+
+ resources :photos do
+  get 'preview', :on => :member
+end
+2.9.2 Adding Collection Routes
+
+To add a route to the collection:
+
+ resources :photos do
+  collection do
+    get 'search'
+  end
+end
+This will enable Rails to recognize paths such as /photos/search with GET, and route to the search action of PhotosController. It will also create the search_photos_url and search_photos_path route helpers.
+
+Just as with member routes, you can pass :on to a route:
+
+ resources :photos do
+  get 'search', :on => :collection
+end
+2.9.3 A Note of Caution
+
+If you find yourself adding many extra actions to a resourceful route, it’s time to stop and ask yourself whether you’re disguising the presence of another resource.
 
 ## Customizing Resourceful Routes
 ### Specifying a Controller to Use
