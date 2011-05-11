@@ -181,7 +181,7 @@ product_path(id) # => /products/:id (例: product_path(10) => /products/10)
 ### 試してみよう!
 
 * Resource Routing によって呼び出される7つのアクションを持つProductsControllerを追加してみよう。
-* 同じリクエストPathを持ち、HTTPメソッドが違うRouteはどうやって呼び出すのか考えよう。
+* 同じリクエストPathを持ち、HTTPメソッドが違うRouteへのリンクをビューに追加してみよう。
 
 ### Singular Resources
 ### Controller Namespaces and Routing
