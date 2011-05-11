@@ -174,7 +174,7 @@ Resource Routingで追加されたRouteは以下のような名前で呼び出�
 ```ruby
 products_path  # => /products
 new_product_path # => /products/new
-edit_product_path(id) # => /products/:id/edit (例: edit_product_path(10) => /photos/10/edit)
+edit_product_path(id) # => /products/:id/edit (例: edit_product_path(10) => /products/10/edit)
 product_path(id) # => /products/:id (例: product_path(10) => /products/10)
 ```
 
