@@ -142,20 +142,24 @@ root :to => "welcome#index" # root_path => '/'
 
 _名前なきRoute使うべからず！_ 名前付きの方がトラブルが少なく、テストもしやすい。
 
-### Resources
+## Resource Routing: the Rails Default
+### Resources on the Web
+### CRUD, Verbs, and Actions
+### Paths and URLs
+### Defining Multiple Resources at the Same Time
+### Singular Resources
+### Controller Namespaces and Routing
+### Nested Resources
+### Creating Paths and URLs From Objects
+### Adding More RESTful Actions
 
-...
-
-### Name Space
-
-...
-
-### Mixed routes
-
-...
-
-### Default route
-
-```ruby
-match ':controller(/:action(/:id(.:format)))'
-```
+## Customizing Resourceful Routes
+### Specifying a Controller to Use
+### Specifying Constraints
+### Overriding the Named Helpers
+### Overriding the new and edit Segments
+### Prefixing the Named Route Helpers
+### Restricting the Routes Created
+### Translated Paths
+### Overriding the Singular Form
+### Using :as in Nested Resources
