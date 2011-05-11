@@ -201,15 +201,18 @@ end
 
 | **HTTPメソッド** | **リクエストPath** | **アクション** | **ヘルパー** |
 |:-----------|------------:|:------------:|:------------:|
-|GET	|/admin/posts	|index	 |admin_posts_path|
-|GET	|/admin/posts/new	|new	 |new_admin_posts_path|
-|POST	|/admin/posts	|create	 |admin_posts_path|
-|GET	|/admin/posts/1	|show	 |admin_post_path(id)|
-|GET	|/admin/posts/1/edit	|edit	 |edit_admin_post_path(id)|
-|PUT	|/admin/posts/1	|update	 |admin_post_path(id)|
-|DELETE	|/admin/posts/1	|destroy	| admin_post_path(id)|
+|GET	|/admin/products	|index	 |admin_products_path|
+|GET	|/admin/products/new	|new	 |new_admin_product_path|
+|POST	|/admin/products	|create	 |admin_products_path|
+|GET	|/admin/products/1	|show	 |admin_product_path(id)|
+|GET	|/admin/products/1/edit	|edit	 |edit_admin_product_path(id)|
+|PUT	|/admin/products/1	|update	 |admin_product_path(id)|
+|DELETE	|/admin/products/1	|destroy	| admin_product_path(id) |
 
 ### Nested Resources
+
+
+
 ### Creating Paths and URLs From Objects
 ### Adding More RESTful Actions
 
