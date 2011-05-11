@@ -156,17 +156,17 @@ RailsではResource Routingの規約に基づいて、HTTPメソッドとURLを�
 resources :products
 ```
 
-これにより、以下のような7つのRouteが追加される。
+これにより、PruductsControllerの7つのアクションとHTTPリクエストをマッピングする以下のようなRouteが追加される。
 
-| Verb | Path | action | used for |
+| HTTPメソッド | リクエストPath | アクション | 一般的な動作 |
 |:-----------|------------:|:------------:|:------------:|
-| GET |	/photos	| index |	display a list of all photos |
-| GET |	/photos/new	| new |	return an HTML form for creating a new photo |
-|POST |	/photos	| create |	create a new photo |
-|GET |	/photos/:id |	show |	display a specific photo |
-|GET |	/photos/:id/edit |	edit |	return an HTML form for editing a photo |
-|PUT |	/photos/:id |	update |	update a specific photo |
-|DELETE | /photos/:id |	destroy |	delete a specific photo|
+| GET |	/products	| index | Productのリストを表示する |
+| GET |	/products/new	| new |	新しいProductを追加するためのフォームを表示する |
+|POST |	/products	| create | 新しいProductを作成する |
+|GET |	/products/:id |	show |	指定されたProductを表示する |
+|GET |	/products/:id/edit |	edit |	指定されたProductを編集するためのフォームを表示する |
+|PUT |	/products/:id |	update | 指定されたProductを更新する |
+|DELETE | /products/:id | destroy | 指定されたProductを削除する |
 
 ### Paths and URLs
 ### Defining Multiple Resources at the Same Time
