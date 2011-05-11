@@ -180,7 +180,7 @@ product_path(id) # => /products/:id (例: product_path(10) => /products/10)
 
 ### 試してみよう!
 
-* Resource Routing によって呼び出される7つのアクションを持つProductsControllerを追加してみよう。
+* Resource Routing によって呼び出される7つのアクションを持つProductsControllerを追加して動作確認やテストをしてみよう。
 * 同じリクエストPathを持ち、HTTPメソッドが違うRouteへのリンクをビューに追加してみよう。
 
 ### 教訓その2
@@ -209,9 +209,36 @@ end
 |PUT	|/admin/products/1	|update	 |admin_product_path(id)|
 |DELETE	|/admin/products/1	|destroy	| admin_product_path(id) |
 
-### Nested Resources
+### 試してみよう!
 
+* Admin::ProductsControllerを追加して動作確認やテストをしてみよう。
 
+### ネストしたリソース
+
+It’s common to have resources that are logically children of other resources. For example, suppose your application includes these models:
+
+ class Magazine < ActiveRecord::Base
+  has_many :ads
+end
+ 
+class Ad < ActiveRecord::Base
+  belongs_to :magazine
+end
+Nested routes allow you to capture this relationship in your routing. In this case, you could include this route declaration:
+
+ resources :magazines do
+  resources :ads
+end
+In addition to the routes for magazines, this declaration will also route ads to an AdsController. The ad URLs require a magazine:
+
+Verb	Path	action	used for
+GET	/magazines/1/ads	index	display a list of all ads for a specific magazine
+GET	/magazines/1/ads/new	new	return an HTML form for creating a new ad belonging to a specific magazine
+POST	/magazines/1/ads	create	create a new ad belonging to a specific magazine
+GET	/magazines/1/ads/1	show	display a specific ad belonging to a specific magazine
+GET	/magazines/1/ads/1/edit	edit	return an HTML form for editing an ad belonging to a specific magazine
+PUT	/magazines/1/ads/1	update	update a specific ad belonging to a specific magazine
+DELETE	/magazines/1/ads/1	destroy	delete a specific ad belonging to a specific magazine
 
 ### Creating Paths and URLs From Objects
 ### Adding More RESTful Actions
