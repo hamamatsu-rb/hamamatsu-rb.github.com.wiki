@@ -243,22 +243,17 @@ end
 |GET	|/products/1/comments/1	|show	 |product_comment_path(id)|
 |GET	|/products/1/comments/1/edit	|edit	 |product_comment_path(id)|
 |PUT	|/products/1/comments/1	|update	 |product_comment_path(id)|
-|DELETE	|//products/1/comments/1	|destroy	| product_comment_path(id) |
+|DELETE	|/products/1/comments/1	|destroy	| product_comment_path(id) |
 
 ### 試してみよう!
 
 * CommentsControllerを追加して動作確認やテストをしてみよう。
 
-### Creating Paths and URLs From Objects
+### パスやURLをモデルオブジェクトから作る
 
-In addition to using the routing helpers, Rails can also create paths and URLs from an array of parameters. For example, suppose you have this set of routes:
+Resource Routingを使うとヘルパーのオプションパラメータとしてidを渡す代わりに、モデルのオブジェクト自体を渡すことができます。
 
- resources :magazines do
-  resources :ads
-end
-When using magazine_ad_path, you can pass in instances of Magazine and Ad instead of the numeric IDs.
-
- <%= link_to "Ad details", magazine_ad_path(@magazine, @ad) %>
+<%= link_to "Comment details", procuct_comment_path(@product, @comment) %>
 You can also use url_for with a set of objects, and Rails will automatically determine which route you want:
 
  <%= link_to "Ad details", url_for(@magazine, @ad) %>
