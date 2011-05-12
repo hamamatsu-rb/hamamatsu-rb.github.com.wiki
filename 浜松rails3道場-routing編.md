@@ -15,6 +15,7 @@
 
 ```sh
 % rails new routing-dojo
+% cd routing-dojo
 % bundle install
 ```
 
