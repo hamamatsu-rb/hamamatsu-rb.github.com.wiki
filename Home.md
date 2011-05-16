@@ -12,7 +12,7 @@
   * [[Hamamatsu.rb#1 2011.03.09 - a set on Flickr|http://www.flickr.com/photos/bigmac/sets/72157626236654358/}]]
 
 ## 資料
-
+* [[参加のしおり]] (作成中)
 * [[メタプログラミングRuby読書会]]
 * [[浜松Rails3道場 Routing編]]
 * [[ポジションペーパー]]
