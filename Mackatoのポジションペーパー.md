@@ -20,7 +20,7 @@
 
 ### 私とRuby on Rails
 
-* 2004年頃、Railsが0.9ぐらいの時に始めた。
+* 2005年頃、Railsが0.9ぐらいの時に始めた。
 * Railsの和書がなかったので、達人書店でAgile Web Development with Railsの初版をPDFで購入して、@youzzと一緒に "Locodocoマップ" というサービスを作りながら、RubyやAjaxも一緒におぼえた。
 * その後 @youzz や静大インターン生と作った "TagClick" というサービスは2年ぐらい運営した後、東京の某会社に売却した。
 * 某大手ブログサービスのソーシャルブックマークをRailsで作り直したりもした。
