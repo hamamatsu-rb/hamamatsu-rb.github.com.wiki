@@ -3,7 +3,7 @@
 毎月第2水曜日の19:00から約2時間の勉強会を定期的に開催しています。
 
 * [[Hamamatsu.rb#4: 2011年6月8日|http://atnd.org/events/15854]] 参加者募集中
-
+  * [[議事録#4]]
 * [[Hamamatsu.rb#3: 2011年5月11日(終了)|http://atnd.org/events/15185]]
   * [[議事録#3]]
 * [[Hamamatsu.rb#2: 2011年4月13日(終了)|http://atnd.org/events/14028]]
