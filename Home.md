@@ -2,24 +2,32 @@
 
 毎月第2水曜日の19:00から約2時間の勉強会を定期的に開催しています。
 
-* [[Hamamatsu.rb#4: 2011年6月8日|http://atnd.org/events/15854]] 参加者募集中
+* Hamamatsu.rb#4: 2011年6月8日
+  * [[参加者募集(ATND)|http://atnd.org/events/15854]]
   * [[第3章 水曜日: ブロック]]
   * [[議事録(4)]]
 
-* [[Hamamatsu.rb#3: 2011年5月11日(終了)|http://atnd.org/events/15185]]
+* Hamamatsu.rb#3: 2011年5月11日
+  * [[参加者募集(ATND)|http://atnd.org/events/15185]](終了)
   * [[議事録(3)]]
 
-* [[Hamamatsu.rb#2: 2011年4月13日(終了)|http://atnd.org/events/14028]]
+* Hamamatsu.rb#2: 2011年4月13日
+  * [[参加者募集(ATND)|http://atnd.org/events/14028]](終了)
   * 議事録(2)→[[第1章 月曜日: オブジェクトモデル]]
 
-* [[Hamamatsu.rb#1: 2011年3月9日(終了)|http://atnd.org/events/13235]]
+* Hamamatsu.rb#1: 2011年3月9日
+  * [[参加者募集(ATND)|http://atnd.org/events/13235]](終了)
   * [[Hamamatsu.rb#1 2011.03.09 - a set on Flickr|http://www.flickr.com/photos/bigmac/sets/72157626236654358/}]]
 
-## 資料
-* [[参加のしおり]] (作成中)
-* [[定例会進行ガイドライン]] (作成中)
-* [[テンプレート]]
+## 勉強会/発表資料
 * [[メタプログラミングRuby読書会]]
 * [[浜松Rails3道場 Routing編]] (非推奨)
-* [[ポジションペーパー]]
+
+## ガイドライン
+* [[参加者のポジションペーパー]]
+* [[参加のしおり]] (作成中)
+* [[定例会進行ガイドライン]] (作成中)
+
+## その他
+* [[テンプレート]]
 * [[SandBox]]
