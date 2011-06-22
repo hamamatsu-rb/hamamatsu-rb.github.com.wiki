@@ -9,20 +9,21 @@
   * [[議事録(5)]]
 
 * Hamamatsu.rb#4: 2011年6月8日
-  * [[参加者募集(ATND)|http://atnd.org/events/15854]](終了)
+  * [[参加者募集(ATND)|http://atnd.org/events/15854]](終了) 出席者17名
   * [[第3章 水曜日: ブロック]]
   * [[議事録(4)]]
 
 * Hamamatsu.rb#3: 2011年5月11日
-  * [[参加者募集(ATND)|http://atnd.org/events/15185]](終了)
+  * [[参加者募集(ATND)|http://atnd.org/events/15185]](終了) 出席者12名
   * [[議事録(3)]]
 
 * Hamamatsu.rb#2: 2011年4月13日
-  * [[参加者募集(ATND)|http://atnd.org/events/14028]](終了)
+  * [[参加者募集(ATND)|http://atnd.org/events/14028]](終了) 出席者15名
   * 議事録(2)→[[第1章 月曜日: オブジェクトモデル]]
 
 * Hamamatsu.rb#1: 2011年3月9日
-  * [[参加者募集(ATND)|http://atnd.org/events/13235]](終了)
+  * Kickoff
+  * [[参加者募集(ATND)|http://atnd.org/events/13235]](終了) 出席者15名
   * [[Hamamatsu.rb#1 2011.03.09 - a set on Flickr|http://www.flickr.com/photos/bigmac/sets/72157626236654358/}]]
 
 ## 勉強会/発表資料
