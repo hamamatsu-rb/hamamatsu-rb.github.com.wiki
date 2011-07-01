@@ -3,8 +3,8 @@
 毎月第2水曜日の19:00から約2時間の勉強会を定期的に開催しています。
 
 * Hamamatsu.rb#5: 2011年7月13日
-  * [[RubyKaigi Advent Calendar 2011|http://rubykaigi.org/2011/ja/advent_calendar]]協賛イベント
   * [[参加者募集中!(ATND)|http://atnd.org/events/16961]]
+  * [[RubyKaigi Advent Calendar 2011|http://rubykaigi.org/2011/ja/advent_calendar]]協賛イベント
   * [[第4章 木曜日: クラス定義]]
   * [[議事録(5)]]
 
