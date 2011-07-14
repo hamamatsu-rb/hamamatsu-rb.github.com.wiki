@@ -7,6 +7,7 @@ https://github.com/hamamatsu-rb/rails3dojo
 ### 資料
 
 * [[其の壱　プロジェクト作成〜Routing編|http://www.slideshare.net/mackato/rails3dojo-routing]]
+* [[其の弐　プロジェクト作成〜Model編|http://www.slideshare.net/mackato/rails3-model-8582810]]
 
 ***
 
