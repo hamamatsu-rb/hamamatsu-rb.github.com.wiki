@@ -2,6 +2,10 @@
 
 毎月第2水曜日の19:00から約2時間の勉強会を定期的に開催しています。
 
+* Hamamatsu.rb#6: 2011年8月10日
+  * [[参加者募集(ATND)|http://atnd.org/events/18256]](参加受付中)
+  * [[第5章 金曜日: コードを記述するコード]]
+
 * Hamamatsu.rb#5: 2011年7月13日
   * [[参加者募集(ATND)|http://atnd.org/events/16961]](終了) 出席者16名
   * [[RubyKaigi Advent Calendar 2011|http://rubykaigi.org/2011/ja/advent_calendar]]協賛イベント
