@@ -4,7 +4,8 @@
 
 * Hamamatsu.rb#8: 2011年10月12日
   * [[参加者募集(ATND)|http://atnd.org/events/20189]](参加募集中)
-  * [[第7章 ActiveRecordの設計 / 第8章 ActiveRecordの中身]]
+  * [[第7章 ActiveRecordの設計]]
+  * [[第8章 ActiveRecordの中身]]
   * [[議事録(8)]]
 
 * Hamamatsu.rb#7: 2011年9月14日
