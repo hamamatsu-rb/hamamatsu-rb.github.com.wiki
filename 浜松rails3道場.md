@@ -8,6 +8,8 @@ https://github.com/hamamatsu-rb/rails3dojo
 
 * [[其の壱　プロジェクト作成〜Routing編|http://www.slideshare.net/mackato/rails3dojo-routing]]
 * [[其の弐　Model編|http://www.slideshare.net/mackato/rails3-model-8582810]]
+* [[其の参　Controller編|http://www.slideshare.net/mackato/rails3-controller]]
+* [[其の四　View編|http://www.slideshare.net/mackato/rails3-view]]
 
 ***
 
