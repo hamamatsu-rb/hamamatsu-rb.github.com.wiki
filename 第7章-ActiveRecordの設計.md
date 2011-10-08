@@ -22,6 +22,7 @@
  * p.218 今は require 'activerecord' すると。require 'active_record' を使えと deprecated warningが出る (suchi)
 * 7.2.3 ActiveRecord::Validations
  * p.221 「ここでこのコードはbase.include()を直接呼び出せないことに注意してほしい」の意味がわからない (suchi)
+ * → わかった。base.sendでprivateの#includeメソッドを呼び出している(動的ディスパッチを使っている)ということ? (suchi)
 
 
 ## リンク
