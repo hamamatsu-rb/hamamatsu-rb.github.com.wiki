@@ -18,6 +18,12 @@
 
 ## 疑問・質問・ポイント
 
+* 7.2.2 ActiveRecord::Base
+ * p.218 今は require 'activerecord' すると。require 'active_record' を使えと deprecated warningが出る (suchi)
+* 7.2.3 ActiveRecord::Validations
+ * p.221 「ここでこのコードはbase.include()を直接呼び出せないことに注意してほしい」の意味がわからない (suchi)
+
+
 ## リンク
 <!-- 勉強会終了後に対応する議事録へのリンクを追加します。 -->
 * [[議事録(7)]]
