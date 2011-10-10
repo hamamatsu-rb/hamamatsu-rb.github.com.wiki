@@ -18,6 +18,8 @@
 
 ## 疑問・質問・ポイント
 
+* 7.1.1
+ * p.215 GEM PATHSが複数になるのはどういう時？RVMでgemset使うと指定したgemsetとglobalの2つがでる (mackato)
 * 7.2.2 ActiveRecord::Base
  * p.218 今は require 'activerecord' すると。require 'active_record' を使えと deprecated warningが出る (suchi)
 * 7.2.3 ActiveRecord::Validations
