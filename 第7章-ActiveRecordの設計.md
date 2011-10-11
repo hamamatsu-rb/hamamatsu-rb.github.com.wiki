@@ -25,7 +25,8 @@
 * 7.2.3 ActiveRecord::Validations
  * p.221 「ここでこのコードはbase.include()を直接呼び出せないことに注意してほしい」の意味がわからない (suchi)
  * → わかった。base.sendでprivateの#includeメソッドを呼び出している(動的ディスパッチを使っている)ということ? (suchi)
-
+* 7.2.4 alias_method_chain()
+ * alias_method_chain(target, feature) で #{target}_with_#{feature}の定義はどこで行われている？ (murase)
 
 ## リンク
 <!-- 勉強会終了後に対応する議事録へのリンクを追加します。 -->
