@@ -27,7 +27,8 @@
  * → わかった。base.sendでprivateの#includeメソッドを呼び出している(動的ディスパッチを使っている)ということ? (suchi)
 * 7.2.4 alias_method_chain()
  * alias_method_chain(target, feature) で #{target}_with_#{feature}の定義はどこで行われている？ (murase)
-
+* 7.3.3 
+ * 依存関係を管理する dependency injection container とは？(murase)
 ## リンク
 <!-- 勉強会終了後に対応する議事録へのリンクを追加します。 -->
 * [[議事録(7)]]
