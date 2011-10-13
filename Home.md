@@ -2,8 +2,13 @@
 
 毎月第2水曜日の19:00から約2時間の勉強会を定期的に開催しています。
 
+* Hamamatsu.rb#9: 2011年11月09日
+//  * [[参加者募集(ATND)|http://atnd.org/events/20189]](参加募集中)
+  * [[第9章 xxxxxxxx]]
+  * [[議事録(9)]]
+
 * Hamamatsu.rb#8: 2011年10月12日
-  * [[参加者募集(ATND)|http://atnd.org/events/20189]](参加募集中)
+  * [[参加者募集(ATND)|http://atnd.org/events/20189]](終了) 出席者11名
   * [[第7章 ActiveRecordの設計]]
   * [[第8章 ActiveRecordの中身]]
   * [[議事録(8)]]
