@@ -13,7 +13,7 @@
 * Hamamatsu.rb#10: 2011年12月07日
   * [[参加者募集(ATND)|http://atnd.org/events/21943]](参加募集中)
   * [[Ruby逆引きレシピ232(1)]]
-  * [[議事録(9)]]
+  * [[議事録(10)]]
 
 * Hamamatsu.rb#9: 2011年11月09日
   * [[参加者募集(ATND)|http://atnd.org/events/20929]](終了)出席者13名
