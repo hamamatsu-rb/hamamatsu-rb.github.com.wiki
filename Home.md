@@ -12,7 +12,7 @@
 
 * Hamamatsu.rb#12: 2012年2月8日
   * [[参加者募集(ATND)|http://atnd.org/events/24192]](募集中)
-  * [[Ruby逆引きレシピ232(3)]]
+  * [[GroupTalk(1)]]
   * [[議事録(12)]]
 
 * Hamamatsu.rb#11: 2012年1月11日
