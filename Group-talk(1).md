@@ -30,7 +30,7 @@
     * 担当: @tezsawa
     * 内容: Rubyの概要をざっと学ぶ。「たのしいRuby 第3版」を90分で全章やる。本は不要。@tezsawaが本からピックアップした例題と解説を読みつつコーディングしていく。
     * 対象: Rubyの初心者。とりあえずRubyの言語的な特徴的を知りたいという人向け。
-    * 参加者: @tezsawa
+    * 参加者: @tezsawa, @jailbreak23
     * Note: 要Ruby実行環境 最小催行人数:3人　Enjoy programming!
 
 
