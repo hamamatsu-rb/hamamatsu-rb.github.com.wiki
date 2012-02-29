@@ -21,6 +21,13 @@
     * 参加者: @mackato @tezsawa
     * Note: 未検証なのでグダる可能性あり。
 
+* テーマ: Ruby入門
+    * 担当: Langur
+    * 内容: IPAで公開されている[OSSモデルカリキュラム導入実証](http://www.ipa.go.jp/software/open/ossc/seika_1005_1.html)の「[Rubyプログラミング入門](http://www.ipa.go.jp/software/open/ossc/download/subject1-2_lesson.pdf)」の内容を雑談しつつ勉強する。わからなかったらお互いに聞く。
+    * 対象: Ruby初心者
+    * 参加者: Langur
+    * Note: 要Ruby実行環境。グダる可能性あり。
+
 * テーマ: これはテンプレート
     * 担当: 名前やハンドル
     * 内容: 内容や意図を簡単に
