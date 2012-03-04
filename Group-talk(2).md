@@ -18,7 +18,7 @@
     * 担当: @mackato
     * 内容: MacRubyというのを使うとRubyでMacアプリが書けるそうです。しかも、Mac App Storeにも出せるとか。面白そうじゃね？
     * 対象: マカー
-    * 参加者: @mackato @tezsawa
+    * 参加者: @mackato @tezsawa @Dragon14
     * Note: 未検証なのでグダる可能性あり。
 
 * テーマ: Ruby入門
