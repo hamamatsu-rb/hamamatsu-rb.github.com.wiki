@@ -25,7 +25,7 @@
     * 担当: Langur
     * 内容: IPAで公開されている[OSSモデルカリキュラム導入実証](http://www.ipa.go.jp/software/open/ossc/seika_1005_1.html)の「[Rubyプログラミング入門](http://www.ipa.go.jp/software/open/ossc/download/subject1-2_lesson.pdf)」の内容を雑談しつつ勉強する。わからなかったらお互いに聞く。
     * 対象: Ruby初心者
-    * 参加者: Langur　, @jacoyutorius , @yowasou , @risgk
+    * 参加者: Langur　, @jacoyutorius , @yowasou , @risgk, @takashi_n
     * Note: 要Ruby実行環境。グダる可能性あり。
 
 * テーマ: 自習！Rails3
