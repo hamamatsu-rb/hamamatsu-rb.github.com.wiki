@@ -34,7 +34,7 @@
     * 対象: Rails初心者
     * 参加者: @sy250, @yas62kuro, @suchi(間に合えば)
     * Note: Rails３のインストールができていると良い。
-http://www.oiax.jp/rails の「Ruby on Rails ステップ・バイ・ステップ」やりませんか？ @yas62kuro
+        * http://www.oiax.jp/rails の「Ruby on Rails ステップ・バイ・ステップ」やりませんか？ @yas62kuro
 * テーマ: これはテンプレート
     * 担当: 名前やハンドル
     * 内容: 内容や意図を簡単に
