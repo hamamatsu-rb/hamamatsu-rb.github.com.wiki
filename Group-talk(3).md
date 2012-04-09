@@ -16,7 +16,7 @@
     * 担当: @tezsawa
     * 内容: みんなでわいわいGitを学べばきっとRubyがもっと楽しくなる！（かも！）
     * 対象: 初心者も上級者も、おとなもこどももおねーさんも…。
-    * 参加者: @tezsawa @Dnaka14 @jacoyutorius @ke_tachibana @Langur @diver_42 @sasakisasa @sy250
+    * 参加者: @tezsawa @Dnaka14 @jacoyutorius @ke_tachibana @Langur @diver_42 @sasakisasa @sy250 @matedoro
     * Note: 少なくともPC、できれば情熱もお持ち下さい。
 
 * テーマ: あなたのブクマ見せてください。
