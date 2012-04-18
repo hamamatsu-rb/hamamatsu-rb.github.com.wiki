@@ -17,7 +17,7 @@
   * [[議事録(15)]]
 
 * Hamamatsu.rb#14: 2012年4月11日
-  * [[参加者募集(ATND)|http://atnd.org/events/26881]]
+  * [[参加者募集(ATND)|http://atnd.org/events/26881]](終了)出席者20名
   * [[Group Talk(3)]]
   * [[議事録(14)]]
 
