@@ -18,7 +18,7 @@
     * 担当: @yohm13
     * 内容: vi使いもemacs使いも、皆何かしらの自分のこだわりやちょっとしたTipsがあるハズ。そんな情報を交換しましょう。
     * 対象: 誰でも。
-    * 参加者: @osarusystem, @jailbreak23,@jacoyutorius
+    * 参加者: @osarusystem, @jailbreak23,@jacoyutorius,@matedoro
     * Note: vi派とemacs派の戦争が勃発しませんように
 
 ---
