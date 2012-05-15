@@ -17,7 +17,7 @@
   * [[議事録(16)]]
 
 * Hamamatsu.rb#15: 2012年5月9日
-  * [[参加者募集(ATND)|http://atnd.org/events/27805]]
+  * [[参加者募集(ATND)|http://atnd.org/events/27805]](終了)出席者12名
   * [[Group Talk(4)]]
   * [[議事録(15)]]
 
