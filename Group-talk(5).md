@@ -19,8 +19,8 @@
     * 対象: 無線LAN接続が可能なPCを持ってきてる人。WiMaxルータを使わせてくれる人大歓迎。
     * 参加者: 
     * Note:
-        Githubにアカウント無い人は作っておいて下さいな。もちろんgitとRubyは入っているに越したことはありません。
-        追記。サンプルにはこのへんを利用する予定です。
+        Githubにアカウント無い人は作っておいて下さいな。もちろんgitとRubyは入っているに越したことはありません。<br>
+        追記。サンプルにはこのへんを利用する予定です。<br>
         www.troubleshooters.com/codecorn/ruby/basictutorial.htm#_Branching
 
 ---
