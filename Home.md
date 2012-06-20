@@ -11,6 +11,11 @@
 
 毎月第2水曜日の19:00から約2時間の勉強会を定期的に開催しています。
 
+* Hamamatsu.rb#17: 2012年7月18日
+  * [[参加者募集(ATND)|http://atnd.org/events/30261]]
+  * [[Group Talk(6)]]
+  * [[議事録(17)]]
+
 * Hamamatsu.rb#16: 2012年6月13日
   * [[参加者募集(ATND)|http://atnd.org/events/29088]]
   * [[Group Talk(5)]]
