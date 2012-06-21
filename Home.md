@@ -17,7 +17,7 @@
   * [[議事録(17)]]
 
 * Hamamatsu.rb#16: 2012年6月13日
-  * [[参加者募集(ATND)|http://atnd.org/events/29088]]
+  * [[参加者募集(ATND)|http://atnd.org/events/29088]](修了)出席者10名
   * [[Group Talk(5)]]
   * [[議事録(16)]]
 
