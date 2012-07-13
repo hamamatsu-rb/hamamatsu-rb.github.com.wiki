@@ -30,6 +30,13 @@
       * Rhodesのインストールと設定についての資料アップしました。http://p.tl/F0he
       * 公式ページにあるサンプル動かすとこまでは行きたいと思います。
 
+* テーマ: Coffee time
+    * 担当: @tezsawa
+    * 内容: Coffeescriptでもくもくしたりがやがやしたり。
+    * 対象: Coffeescriptのことを知りたい人 | コーヒー好きな人　| Coffeescriptについて熱く語りたい人 | コーヒーについて熱く語りたい人
+    * 参加者: @tezsawa
+    * Note: Coffeescriptについてはまずはこちらから: http://coffeescript.org
+ 
 * テーマ: これはテンプレート
     * 担当: 名前やハンドル
     * 内容: 内容や意図を簡単に
