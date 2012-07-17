@@ -18,7 +18,7 @@
     * 担当: @mackato
     * 内容: RubyMotion買ってみましたが全然遊べてないのでこの機会に遊んでみたいと思います。
     * 対象: RubyMotionに興味はあるけど買うのはちょっとなぁ？という方。RubyとiOS両方興味があるという方。
-    * 参加者: @mackato @jacoyutorius
+    * 参加者: @mackato 
     * Note: みんなでプロジェクターみながらライブコーディングでいろいろ試してみるのはどうですか？
 
 * テーマ: Rhodesで遊んでみよう
@@ -34,7 +34,7 @@
     * 担当: @tezsawa
     * 内容: Coffeescriptでもくもくしたりがやがやしたり。
     * 対象: Coffeescriptのことを知りたい人 | コーヒー好きな人　| Coffeescriptについて熱く語りたい人 | コーヒーについて熱く語りたい人
-    * 参加者: @tezsawa
+    * 参加者: @tezsawa @jacoyutorius
     * Note: Coffeescriptについてはまずはこちらから: http://coffeescript.org
  
 * テーマ: これはテンプレート
