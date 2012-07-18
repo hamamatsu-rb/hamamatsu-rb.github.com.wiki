@@ -20,6 +20,7 @@
     * 対象: RubyMotionに興味はあるけど買うのはちょっとなぁ？という方。RubyとiOS両方興味があるという方。
     * 参加者: @mackato 
     * Note: みんなでプロジェクターみながらライブコーディングでいろいろ試してみるのはどうですか？
+      * Nitronのチュートリアルをやろうかなと思っています - https://github.com/mattgreen/nitron/wiki/Tutorial
 
 * テーマ: Rhodesで遊んでみよう
     * 担当: @yas62kuro
