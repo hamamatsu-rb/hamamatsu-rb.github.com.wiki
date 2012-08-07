@@ -13,7 +13,7 @@
 ↓ここに話したいテーマを書く(8/3まで)
 
 * テーマ: Ruby on 山ライオン
-    * 担当: @mackato
+    * 担当: @mackato, @sasakisasa
     * 内容: OS X Mountain Lion でのRuby開発環境について
     * 対象: OS X Mountain Lionをもう入れた方、これから入れてみようという方
     * 参加者: @mackato
