@@ -16,7 +16,7 @@
     * 担当: @mackato
     * 内容: Railsアプリケーションを開発、運用する際の効率的なシステム設計について考えてみる
     * 対象: Railsアプリケーションを開発、運用する(したい)方
-    * 参加者: @mackato
+    * 参加者: @mackato @suchi
     * Note: 参考書をみんなで持参しましょう。Cacooが使えれば便利かも https://cacoo.com/lang/ja/
       * @mackato(ウェブオペレーション、継続的デリバリー、Amazon Web Serviceガイドブック)
 
