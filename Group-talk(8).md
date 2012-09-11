@@ -19,7 +19,8 @@
     * 参加者: @mackato @suchi @sasakisasa
     * Note: 参考書をみんなで持参しましょう。Cacooが使えれば便利かも https://cacoo.com/lang/ja/
       * @mackato(ウェブオペレーション、継続的デリバリー、Amazon Web Serviceガイドブック)
-      * @suchi(サービスデザインパターン)
+      * @suchi (サービスデザインパターン)
+
 ---
  
 * テーマ: これはテンプレート
