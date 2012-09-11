@@ -18,7 +18,7 @@
     * 対象: Railsアプリケーションを開発、運用する(したい)方
     * 参加者: @mackato @suchi @sasakisasa
     * Note: 参考書をみんなで持参しましょう。Cacooが使えれば便利かも https://cacoo.com/lang/ja/
-      * @mackato(ウェブオペレーション、継続的デリバリー、Amazon Web Serviceガイドブック)
+      * @mackato(ウェブオペレーション、継続的デリバリー、Amazon Web Serviceガイドブック、AWSクラウドデザインパターン設計ガイド)
       * @suchi (サービスデザインパターン)
 
 ---
