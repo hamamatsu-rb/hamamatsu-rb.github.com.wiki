@@ -25,5 +25,22 @@
   * ウェブサーバー、ロードバランサー、CDN、キャッシュサーバー
   * Ruby（バージョン、システム or rvm or rbenv）、Rails（バージョン）
   * データベース（RDBMS、NoSQL）、メッセージ・キュー、スケジューラー
+  * 外部API
+* 必要なリソースの見積り方法
 * 開発、運用体制
 
+## ケーススタディ
+
+ウェブ上で確認できる実際のRailsシステムの実例。
+
+* Cookpad - [Ruby を利用した大規模ウェブサービスの開発・運用](http://www.slideshare.net/hotchpotch/ruby-8630511)
+* CoffeeMeeting - [CoffeeMeetingの現在のシステム構成を公開します](http://coffeemeeting.tumblr.com/post/29882811187/coffeemeeting)
+
+## 課題
+
+実際のユースケースを想定してシステム構成を考えて、費用を見積ってみる。
+
+例)
+* コンシュマー向けウェブサービスを立ち上げたスタートアップ（社員2名）
+* 企業向けSaaSを提供するベンチャー企業（社員20名）
+* 大手企業の社内システム（社員5,000名）
