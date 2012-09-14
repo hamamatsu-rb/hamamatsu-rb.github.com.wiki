@@ -2,6 +2,12 @@
 * 担当: @mackato
 * 内容: Railsアプリケーションを開発、運用する際の効率的なシステム設計について考えてみる
 
+## 報告
+
+Railsアプリケーションに必要なコンポーネントについておさらいしながら、Cacooで図を書いてみました。具体的なユースケースを想定して見積りというところまではできなかったので、次回以降やってみたいです。
+
+![Rails設計ワークショップ資料](https://cacoo.com/diagrams/PXnCfvQ7675OQC1A-1A4E2.png)
+
 ## Rails Architecture
 
 ![Rails Architecture](http://recipe4developer.files.wordpress.com/2011/09/image_thumb.png?w=1200&h=574)<br>
