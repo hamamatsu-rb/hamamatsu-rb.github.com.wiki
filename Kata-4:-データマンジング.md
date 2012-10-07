@@ -1,4 +1,3 @@
-# Kata 4: データマンジング
 原文："Kata Four: Data Munging" http://codekata.pragprog.com/2007/01/kata_four_data_.html
 
 Martin Fowler gave me a hard time for KataTwo, complaining that it was yet another single-function, academic exercise. Which, or course, it was. So this week let’s mix things up a bit. 
