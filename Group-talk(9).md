@@ -25,7 +25,7 @@
 	* 対象:
 		* 操作を覚える時間を確保したい人。
 		* 一人もくもく会ではモチベーションが上がらない人。
-	* 参加者: @cherenkov, @mackato, @k0sukey
+	* 参加者: @cherenkov, @mackato, @k0sukey, @yowasou
 	* Note:
 		* 無料なのでインストールしてきてください。[Sublime Text - Download](http://www.sublimetext.com/2)
 		* ハンズオンで使える各言語コードはこの辺から。[Github - Top Languages](https://github.com/languages/)
