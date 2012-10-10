@@ -8,7 +8,7 @@
     * 担当: @ke_tachibana
     * 内容: Hamamatsu.rbでも何度か話題になったCodeKata。実際にやってみよう。
     * 対象: 開発マシンを持ち込む必要アリ。Wimaxとかテザリング可能なスマホとか大歓迎。
-    * 参加者: @ohkita
+    * 参加者: @ohkita, @rew
     * Note:
         [Kata Four](http://codekata.pragprog.com/2007/01/kata_four_data_.html)あたり良さ気だったので、
         勝手に怪しげな日本語訳を用意しました。[[Kata 4: データマンジング]] 翻訳のツッコミや修正や訳し直しは大歓迎。
