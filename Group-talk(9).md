@@ -8,7 +8,7 @@
     * 担当: @ke_tachibana
     * 内容: Hamamatsu.rbでも何度か話題になったCodeKata。実際にやってみよう。
     * 対象: 開発マシンを持ち込む必要アリ。Wimaxとかテザリング可能なスマホとか大歓迎。
-    * 参加者: 
+    * 参加者: @ohkita
     * Note:
         [Kata Four](http://codekata.pragprog.com/2007/01/kata_four_data_.html)あたり良さ気だったので、
         勝手に怪しげな日本語訳を用意しました。[[Kata 4: データマンジング]] 翻訳のツッコミや修正や訳し直しは大歓迎。
@@ -25,7 +25,7 @@
 	* 対象:
 		* 操作を覚える時間を確保したい人。
 		* 一人もくもく会ではモチベーションが上がらない人。
-	* 参加者: @cherenkov, @mackato, @k0sukey, @yowasou, @matedoro, @ohkita
+	* 参加者: @cherenkov, @mackato, @k0sukey, @yowasou, @matedoro 
 	* Note:
 		* 無料なのでインストールしてきてください。[Sublime Text - Download](http://www.sublimetext.com/2)
 		* ハンズオンで使える各言語コードはこの辺から。[Github - Top Languages](https://github.com/languages/)
