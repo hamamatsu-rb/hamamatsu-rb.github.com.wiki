@@ -18,7 +18,7 @@
   * [[議事録(21)]]
 
 * Hamamatsu.rb#20: 2012/10/10(水)
-  * [[参加者募集(ATND)|http://atnd.org/events/32375]] 
+  * [[参加者募集(ATND)|http://atnd.org/events/32375]] (終了)出席者10名
   * [[Group Talk(9)]]
   * [[議事録(20)]]
 
