@@ -18,7 +18,7 @@
 * テーマ: CodeKata in action.
     * 担当: @ohkita
     * 内容: 前回に引き続きCodeKata。Rubyを楽しもう。
-    * 対象: 開発マシンを持ち込む必要アリ。Wimaxとかテザリング可能なスマホとか大歓迎。
+    * 対象: コーディングがしたい人。開発マシンを持ち込む必要アリ。Wimaxとかテザリング可能なスマホとか大歓迎。
     * 参加者: @ohkita
     * Note:
         * [練習問題集](http://vipprog.net/wiki/exercise.html#y8402045) 
