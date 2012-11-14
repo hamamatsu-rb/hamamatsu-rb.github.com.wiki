@@ -12,3 +12,13 @@
     * 対象: Ruby初心者から上級者まで誰でもWelcome！
     * 参加者: @jacoyutorius
     * Note: ソース=> https://github.com/jacoyutorius/gmap_sinatra
+
+---
+
+* テーマ: CodeKata in action.
+    * 担当: @ohkita
+    * 内容: 前回に引き続きCodeKata。Rubyを楽しもう。
+    * 対象: 開発マシンを持ち込む必要アリ。Wimaxとかテザリング可能なスマホとか大歓迎。
+    * 参加者: @ohkita
+    * Note:
+
