@@ -5,10 +5,9 @@
 # テーマ
 
 ---
-
-* テーマ: これはテンプレート
-    * 担当: 名前やハンドル
-    * 内容: 内容や意図を簡単に
-    * 対象: 参考に対象者の条件などを書いてもおk
-    * 参加者: ここに参加者は名前(or handle)を書く
-    * Note: その他コメント。
+* テーマ: 俺の書いたコードをお前らがレビューする会
+    * 担当: @jacoyutorius
+    * 内容: Sinatra + gmap.js + facebookAPI で簡単なアプリを作ってみたものの、基本的なRubyの書き方とかWebAPI使う時のお作法とかわからない。実践的なノウハウを学びたいです。
+    * 対象: Ruby初心者から上級者まで誰でもWelcome！
+    * 参加者: @jacoyutorius
+    * Note: ソース=> https://github.com/jacoyutorius/gmap_sinatra
