@@ -17,7 +17,7 @@
 ---
 
 * テーマ: 予習 Rails 4.0
-    * 担当: @mackato
+    * 担当: @mackato, @yowasou
     * 内容: 間もなくリリースされるRails4.0の新機能をつまみ食いしてみましょう
     * 対象: Rails好きな人
     * 参加者: @mackato
