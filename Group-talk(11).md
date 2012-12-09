@@ -12,8 +12,8 @@
     * 対象: コーディングがしたい人。開発マシンを持ち込む必要アリ。Wimaxとかテザリング可能なスマホとか大歓迎。
     * 参加者: @ohkita
     * Note:
-　　　　　* [練習問題集](http://vipprog.net/wiki/exercise.html#y8402045) 
-        * 今回はカレンダー出力にトライしてみましょう。
+      * [練習問題集](http://vipprog.net/wiki/exercise.html#y8402045) 
+      * 今回はカレンダー出力にトライしてみましょう。
 ---
 
 * テーマ: 予習 Rails 4.0
