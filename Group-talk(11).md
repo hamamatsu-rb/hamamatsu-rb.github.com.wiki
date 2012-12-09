@@ -14,6 +14,7 @@
     * Note:
       * [練習問題集](http://vipprog.net/wiki/exercise.html#y8402045) 
       * 今回はカレンダー出力にトライしてみましょう。
+
 ---
 
 * テーマ: 予習 Rails 4.0
