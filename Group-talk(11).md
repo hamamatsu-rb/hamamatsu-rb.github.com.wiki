@@ -17,11 +17,11 @@
 
 ---
 
-* テーマ: 予習 Rails 4.0
-    * 担当: @mackato, @yowasou, @ke_tachibana, @ryudo, @sasakisasa
+* テーマ: [[予習 Rails 4.0]]
+    * 担当: @mackato
     * 内容: 間もなくリリースされるRails4.0の新機能をつまみ食いしてみましょう
     * 対象: Rails好きな人
-    * 参加者: @mackato
+    * 参加者: @mackato, @yowasou, @ke_tachibana, @ryudo, @sasakisasa
     * Note:
       * ハンズオン形式で進めたいと思っています。
       * 下記を参考に bundle install まで事前におこなっておいてください。<br />
