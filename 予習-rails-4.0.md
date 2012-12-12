@@ -1,3 +1,8 @@
+### 参考
+
+* http://edgeguides.rubyonrails.org/4_0_release_notes.html
+* https://speakerdeck.com/spastorino/rails-4-in-30
+
 ## インストール
 
 <pre>
