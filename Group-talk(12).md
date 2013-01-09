@@ -2,7 +2,7 @@
     * 担当: @jacoyutorius
     * 内容: Gem作成ツール、Jewelerを使ってオレオレGemを作ってみます。
     * 対象: 誰でも。
-    * 参加者: @jacoyutorius @suchi @mackato
+    * 参加者: @jacoyutorius @suchi @mackato @yowasou
     * Note: 
         * 流石にRubygems.org に登録はしません、Githubで公開するくらいまでできれば。
         * このへんを参考に。
