@@ -12,6 +12,11 @@
 
 毎月第2水曜日の19:00から約2時間の勉強会を定期的に開催しています。
 
+* Hamamatsu.rb#23: 2013/02/13(水)
+  * [[参加者募集(ATND)|http://atnd.org/events/35917]]
+  * [[Code Rendezvous(1)]]
+  * [[議事録(24)]]
+
 * Hamamatsu.rb#23: 2013/01/09(水)
   * [[参加者募集(ATND)|http://atnd.org/events/35067]] (終了) 出席者8名
   * [[Group Talk(12)]]
