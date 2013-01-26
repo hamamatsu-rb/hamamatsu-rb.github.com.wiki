@@ -1,7 +1,7 @@
 皆で１つの課題をプログラミングし、書いたコードをお互いにレビューします。
 ペアプログラミング、TDD/BDD、コードレビューなどを体験できます。
 Coding Dojoと呼ばれるものです。多分。
-（http://www.atmarkit.co.jp/fcoding/rails/articles/passionate/03/passionate03a.html）
+（ http://www.atmarkit.co.jp/fcoding/rails/articles/passionate/03/passionate03a.html ）
 
 1. ランダムでペアを作る
 2. テストを書く
