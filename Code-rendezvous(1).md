@@ -17,7 +17,7 @@ Coding Dojoと呼ばれるものです。多分。
 
 初回のお題は特に希望がなければ、以下の"[CodeKata4 - Data Munging](http://d.hatena.ne.jp/KShun/20070826/1188116771)"あたりをやってみるつもりです。
 （すでに一度やった人もいるでしょうが、CodeKataなので何度反復しても良いでしょう）
-
+ (weather.datとfootball.datが無いようですね(uchiyama))
 
 
 ## ペアプログラミング
