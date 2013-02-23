@@ -31,16 +31,12 @@ h2. 会場
 西部地域交流プラザパレット　ミーティングルームD
 "交通アクセス":http://www.s-palette.jp/
 
-h2. ハッシュタグ
-
- #hmrb  (2012年までは#hamamatsurbでしたが2013からこちらが公式になりました)
-
 h2. 参加方法
 
 *このATNDより登録をお願いいたします。*
 よろしければ、オンライン上の Hamamatsu.rbコミュニティ にも参加をお願いします。
 
-* ポジションペーパ: 参加の前に "ポジションペーパ(PP)":https://github.com/hamamatsu-rb/hamamatsu-rb.github.com/wiki/%E3%83%9D%E3%82%B8%E3%82%B7%E3%83%A7%E3%83%B3%E3%83%9A%E3%83%BC%E3%83%91%E3%83%BC を作って登録しましょう。また他の参加者のPPに目を通しておくと参加しやすいですよ。
+* ポジションペーパ: 参加の前に "ポジションペーパ":https://github.com/hamamatsu-rb/hamamatsu-rb.github.com/wiki/%E3%83%9D%E3%82%B8%E3%82%B7%E3%83%A7%E3%83%B3%E3%83%9A%E3%83%BC%E3%83%91%E3%83%BC を作って登録しましょう。また他の参加者のものに目を通しておくと参加しやすいですよ。
 * GitHub: "hamamatsu-rb":https://github.com/hamamatsu-rb (アカウント教えてもらえればメンバー追加します)
 * Twitter: "@hamamatsurb":https://twitter.com/hamamatsurb (「@hamamatsurb subscribe」とつぶやけば自動フォローします）
 * Facebook: "Hamamatsu.rb":https://www.facebook.com/pages/Hamamatsurb/196508373706679 (イイね！してね！)
