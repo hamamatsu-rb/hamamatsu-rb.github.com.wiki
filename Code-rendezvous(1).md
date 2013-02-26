@@ -1,3 +1,7 @@
+* コードは https://github.com/hamamatsu-rb/coding-dojo に
+* nn_user1_user2 フォルダを作成する
+
+
 ## コーディング道場(Coding Dojo)
 
 皆で１つの課題をプログラミングし、書いたコードをお互いにレビューします。
