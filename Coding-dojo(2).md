@@ -20,8 +20,9 @@ LTSVってなんですか?
 
 ## 課題内容
 
-1. 今回のATNDアンケートCSV(これ)をLTSVファイルにしてください。ワンライナーでもOK
-    * labelはname, ...
+1. 今回の[ATNDアンケートCSV(これ)](https://github.com/hamamatsu-rb/coding-dojo/tree/master/25_data)をLTSVファイルにしてください。ワンライナーでもOK
+    * labelはname,comment,status,lt,places,newplace,movies,popular,open,date
+    * 改行を含むフィールドやヘッダ行の1行目を削除したデータから初めても構いません
 2. 以下の機能を持ったLTSVクラスを作成してください。
     * 1のLTSVファイルを読み込める
     * 読み込んだデータをHashで返すことができる
