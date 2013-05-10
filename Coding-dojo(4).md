@@ -8,4 +8,4 @@ https://github.com/hamamatsu-rb/coding-dojo に 27_user1_user2 というフォ�
 
 ## 課題
 
-[[課題リスト#-2]] 逆ポーランド記法
+[[課題リスト]] 逆ポーランド記法
