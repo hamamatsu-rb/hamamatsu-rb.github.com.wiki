@@ -91,3 +91,6 @@
 
     * 簡単なrspecの使い方
         * 前述のt_wadaさんの[「RSpecの入門とその一歩先へ」](http://d.hatena.ne.jp/t-wada/20100228/p1) を写経してみるのがオススメ
+
+## RSpecのマッチャ－一覧
+綺麗にまとまっていたので載せておきます。[「RSpecの標準matchers(マッチャー)一覧」] (http://morizyun.github.io/blog/rspec-builtin-matcher-rails/)
