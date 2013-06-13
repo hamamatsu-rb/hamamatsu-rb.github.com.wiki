@@ -14,7 +14,12 @@
 
 毎月第2水曜日の19:00から約2時間の勉強会を定期的に開催しています。
 
-* Hamamatsu.rb#28: 2013/06/12(水)
+* Hamamatsu.rb#29: 2013/07/10(水)
+  * [[参加者募集(ATND)|http://atnd.org/events/xxxxx]] (準備中)
+  * [[Coding Dojo(6)]]
+  * [[議事録(29)]]
+
+* Hamamatsu.rb#28: 2013/06/12(水) (終了) 出席者11名
   * [[参加者募集(ATND)|http://atnd.org/events/39695]] 
   * [[Coding Dojo(5)]]
   * [[議事録(28)]]
