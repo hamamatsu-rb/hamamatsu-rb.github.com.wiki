@@ -16,7 +16,7 @@
 
 * Hamamatsu.rb#30: 2013/08/07(水)
   * 第2水曜日がお盆休み直球どまん中ストライクアウッのため、8月は第1水曜日になりました
-  * [[参加者募集(ATND)|http://atnd.org/events/xxxxx]] (準備中)
+  * [[参加者募集(DoorKeeper)|http://hmrb.doorkeeper.jp/events/4989]] (準備中)
   * [[Coding Dojo(7)]]
   * [[議事録(30)]]
 
