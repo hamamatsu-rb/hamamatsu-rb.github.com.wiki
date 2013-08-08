@@ -14,7 +14,12 @@
 
 毎月第2水曜日の19:00から約2時間の勉強会を定期的に開催しています。
 
-* Hamamatsu.rb#30: 2013/08/07(水)
+* Hamamatsu.rb#31: 2013/09/11(水)
+  * [[参加者募集(DoorKeeper)|http://hmrb.doorkeeper.jp/events/5302]]
+  * もくもく会
+  * [[議事録(31)]]
+
+* Hamamatsu.rb#30: 2013/08/07(水) (終了) 出席者9名
   * 第2水曜日がお盆休み直球どまん中ストライクアウッのため、8月は第1水曜日になりました
   * [[参加者募集(DoorKeeper)|http://hmrb.doorkeeper.jp/events/4989]]
   * [[Coding Dojo(7)]]
