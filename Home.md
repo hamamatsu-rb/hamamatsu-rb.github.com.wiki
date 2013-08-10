@@ -23,7 +23,7 @@
   * 第2水曜日がお盆休み直球どまん中ストライクアウッのため、8月は第1水曜日になりました
   * [[参加者募集(DoorKeeper)|http://hmrb.doorkeeper.jp/events/4989]] (終了) 出席者9名
   * [[Coding Dojo(7)]]
-  * [[議事録(30)]]
+  * [[議事録(30)これからのHamamatsu.rbについて]]
 
 * Hamamatsu.rb#29: 2013/07/10(水)
   * [[参加者募集(ATND)|http://atnd.org/events/40564]] (終了) 出席者13名
