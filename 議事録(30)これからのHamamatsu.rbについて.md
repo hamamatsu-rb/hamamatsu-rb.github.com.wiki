@@ -70,20 +70,39 @@ http://spending.jp/
 ### →グループトーク＋もくもく会に決定。
 
 ## 発表 @suchi「ruby kaigi 2013ミニ報告」
-
+http://www.slideshare.net/suchi/rk2013
+* 高レベル国際会議になったような感じ。
+* プロの同時通訳がついていた。参加費は高くなって20000円！！
+* ビジネスチックになった。
+* heroku弁当が出た。
+* バッググラウンドジョブの落し方とか。
+* ふつうレベルの発表もあった。
+* 実際に会うと勇気付けられる。
+* trick（むつかしいコードコンテスト）の詳細はルビマガで！！
+* trick2014に参加したい！！
 
 ## 発表 @jacoyutorius「Hamamatsu.rb参加者の参加回数を表示するサービスを作ってみた」
-
+http://www.slideshare.net/YutoOgi/hamamatsurb30
+* event_feed.rbのコンベンションではまった。
+* xpathはchromeデベロッパーツールを使うと捗る。
+* Hashie::Mashを使ってみた。ハッシュの要素をメソッドのように参照できる。
 
 ## 発表 @langur「Hamamatsu.rb twitterボット ruby版コードレビュー」
-
+* 同じツイートでなくても、連続でツイートさせるとエラーになってしまう。
+* 時間差？？
+* 過去10回くらいと同じつぶやきはできないらしい。
+* つぶやきのステータスが同じだとダメらしい？？
+* 定期実行できる無料サービスを模索中。
+* まだgithubには置いてない。(gistならコピペで置ける。
+* reverse_eachを使うといい。eachの逆。
+* フォローされた時の処理は実装してない。これから実装。
+* 無視リストも。
+* githubにpythonでできたボットがある
 
 ## KPT
+http://kpt-it.herokuapp.com/242ee25b97adc1cc62eea7fdb14d166e
 
 ## 次回の予告と担当割り振り
- * 告知(ATNDとか)： 
- * モデレータ： 
- * 議事禄er： 
-
-
-(議事録中)
+ * 告知(ATNDとか)： @jacoyutorius
+ * モデレータ： @suchi
+ * 議事禄er： @langur
