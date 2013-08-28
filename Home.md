@@ -16,7 +16,7 @@
 
 * Hamamatsu.rb#31: 2013/09/11(水)
   * [[参加者募集(DoorKeeper)|http://hmrb.doorkeeper.jp/events/5302]]
-  * もくもく会
+  * [[もくもく課題(2013 09 ~ )]]
   * [[議事録(31)]]
 
 * Hamamatsu.rb#30: 2013/08/07(水)
