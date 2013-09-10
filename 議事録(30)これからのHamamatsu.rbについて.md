@@ -12,7 +12,7 @@
 5. 発表
 * @suchi「ruby kaigi 2013ミニ報告」
 * @jacoyutorius「Hamamatsu.rb参加者の参加回数を表示するサービスを作ってみた」
-* @langur「Hamamatsu.rb twitterボット ruby版コードレビュー」
+* @osarusystem「Hamamatsu.rb twitterボット ruby版コードレビュー」
 6. KPT(最後の15分)
 7. 次回の予告と担当割り振り
 
@@ -87,7 +87,7 @@ http://www.slideshare.net/YutoOgi/hamamatsurb30
 * xpathはchromeデベロッパーツールを使うと捗る。
 * Hashie::Mashを使ってみた。ハッシュの要素をメソッドのように参照できる。
 
-## 発表 @langur「Hamamatsu.rb twitterボット ruby版コードレビュー」
+## 発表 @osarusystem「Hamamatsu.rb twitterボット ruby版コードレビュー」
 * 同じツイートでなくても、連続でツイートさせるとエラーになってしまう。
 * 時間差？？
 * 過去10回くらいと同じつぶやきはできないらしい。
@@ -105,4 +105,4 @@ http://kpt-it.herokuapp.com/242ee25b97adc1cc62eea7fdb14d166e
 ## 次回の予告と担当割り振り
  * 告知(ATNDとか)： @jacoyutorius
  * モデレータ： @suchi
- * 議事禄er： @langur
+ * 議事禄er： @osarusystem
