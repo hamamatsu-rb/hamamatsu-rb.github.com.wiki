@@ -20,7 +20,7 @@
   * [[議事録(32)]]
 
 * Hamamatsu.rb#31: 2013/09/11(水)
-  * [[参加者募集(DoorKeeper)|http://hmrb.doorkeeper.jp/events/5302]]
+  * [[参加者募集(DoorKeeper)|http://hmrb.doorkeeper.jp/events/5302]] (終了) 出席者11名
   * [[もくもく課題(2013 09 ~ )]]
   * [[議事録(31)]]
 
