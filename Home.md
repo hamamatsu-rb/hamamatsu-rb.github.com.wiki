@@ -14,9 +14,13 @@
 
 毎月第2水曜日の19:00から約2時間の勉強会を定期的に開催しています。
 
-* Hamamatsu.rb#35: 2014/01/15(水)
+* Hamamatsu.rb#36: 2014/02/12(水) ? 
+  * [[参加者募集(DoorKeeper)|http://hmrb.doorkeeper.jp/events/xxxx]] (準備中)
+  * [[議事録(36)]]
+
+* Hamamatsu.rb#35: 2014/01/15(水) 
   * 一般的な始業3日目は辛かろうと、今回は第3水曜日です。ご注意ください
-  * [[参加者募集(DoorKeeper)|http://hmrb.doorkeeper.jp/events/xxx]] (準備中)
+  * [[参加者募集(DoorKeeper)|http://hmrb.doorkeeper.jp/events/7727]] (終了) 出席者9名
   * [[議事録(35)]]
 
 * Hamamatsu.rb#34: 2013/12/11(水)
