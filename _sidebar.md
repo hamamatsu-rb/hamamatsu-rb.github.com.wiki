@@ -2,6 +2,9 @@
 
 * [[参加のしおり]]
 * [[ポジションペーパー]]
+
+* [定期勉強会](https://github.com/hamamatsu-rb/hamamatsu-rb.github.com/wiki#%E5%AE%9A%E6%9C%9F%E5%8B%89%E5%BC%B7%E4%BC%9A)
+
 * [[定例会進行ガイドライン]] 
 * [[テンプレート]]
   * [[テンプレート::議事録(n)]]
