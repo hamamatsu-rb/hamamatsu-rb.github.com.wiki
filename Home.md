@@ -22,8 +22,13 @@
 
 毎月第2水曜日の19:00から約2時間の勉強会を定期的に開催しています。
 
+* Hamamatsu.rb#41: 2014/07/09(水)
+  * [[参加者募集(DoorKeeper)|http://hmrb.doorkeeper.jp/events/xxxxx]] (参加者募集中)
+  * [[もくもく課題(2014/07)]]
+  * [[議事録(41)]]
+
 * Hamamatsu.rb#40: 2014/06/11(水)
-  * [[参加者募集(DoorKeeper)|http://hmrb.doorkeeper.jp/events/]] (参加者募集中)
+  * [[参加者募集(DoorKeeper)|http://hmrb.doorkeeper.jp/events/11948]] (終了) 出席者10名
   * [[もくもく課題(2014/06)]]
   * [[議事録(40)]]
 
