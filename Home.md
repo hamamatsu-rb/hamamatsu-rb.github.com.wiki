@@ -24,7 +24,7 @@
 
 * Hamamatsu.rb#43: 2014/09/10(水)
   * 会場: [[ココタネ|http://www.cocotane.com/]] (新浜松駅徒歩1分) 予定
-  * [[参加者募集(DoorKeeper)|http://hmrb.doorkeeper.jp/events/xxxxx]] (準備中)
+  * [[参加者募集(DoorKeeper)|http://hmrb.doorkeeper.jp/events/14153]] (募集中)
   * [[もくもく課題(2014/09)]]
   * [[議事録(43)]]
 
