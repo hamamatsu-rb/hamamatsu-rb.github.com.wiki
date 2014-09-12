@@ -22,9 +22,14 @@
 
 毎月第2水曜日の19:00から約2時間の勉強会を定期的に開催しています。
 
+* Hamamatsu.rb#44: 2014/10/08(水)
+  * [[参加者募集(DoorKeeper)|http://hmrb.doorkeeper.jp/events/xxxxx]] (準備中)
+  * [[もくもく課題(2014/10)]]
+  * [[議事録(44)]]
+
 * Hamamatsu.rb#43: 2014/09/10(水)
   * 会場はコワーキングスペース [[ココタネ|http://www.cocotane.com/]] (新浜松駅徒歩1分) です。
-  * [[参加者募集(DoorKeeper)|http://hmrb.doorkeeper.jp/events/14153]] (募集中)
+  * [[参加者募集(DoorKeeper)|http://hmrb.doorkeeper.jp/events/14153]] (終了) 出席者9名
   * [[もくもく課題(2014/09)]]
   * [[議事録(43)]]
 
