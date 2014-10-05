@@ -23,7 +23,8 @@
 毎月第2水曜日の19:00から約2時間の勉強会を定期的に開催しています。
 
 * Hamamatsu.rb#44: 2014/10/08(水)
-  * [[参加者募集(DoorKeeper)|http://hmrb.doorkeeper.jp/events/xxxxx]] (準備中)
+  * 会場はコワーキングスペースココタネが9/Eで閉鎖されたため、鴨江アートセンター(旧鴨江別館)の予定です。
+  * [[参加者募集(DoorKeeper)|http://hmrb.doorkeeper.jp/events/15535]]
   * [[もくもく課題(2014/10)]]
   * [[議事録(44)]]
 
