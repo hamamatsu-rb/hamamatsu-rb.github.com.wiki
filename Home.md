@@ -22,17 +22,27 @@
 
 毎月第2水曜日の19:00から約2時間の勉強会を定期的に開催しています。
 
+* Hamamatsu.rb#46: 2014/12/10(水)
+  * [[参加者募集(DoorKeeper)|http://hmrb.doorkeeper.jp/events/xxxxx]] (準備中)
+  * [[議事録(46)]]
+  * 形態は検討中です。忘年LT大会とか、ドキッ! Rubyistだらけのプレゼント交換会、とか
+
+* Hamamatsu.rb#45: 2014/11/12(水)
+  * [[参加者募集(DoorKeeper)|http://hmrb.doorkeeper.jp/events/16662]]
+  * [[議事録(45)]]
+  * 会場は駅南徒歩10分のJOKAFE(静岡県浜松市中区海老塚2-18-28-1)です
+
 * Hamamatsu.rb#44: 2014/10/08(水)
-  * 会場はコワーキングスペースココタネが9/Eで閉鎖されたため、鴨江アートセンター(旧鴨江別館)の予定です。
-  * [[参加者募集(DoorKeeper)|http://hmrb.doorkeeper.jp/events/15535]]
+  * [[参加者募集(DoorKeeper)|http://hmrb.doorkeeper.jp/events/15535]] (終了) 出席者9名
   * [[もくもく課題(2014/10)]]
   * [[議事録(44)]]
+  * 会場はコワーキングスペースココタネが9/Eで閉鎖されたため、鴨江アートセンター(旧鴨江別館)の予定です。
 
 * Hamamatsu.rb#43: 2014/09/10(水)
-  * 会場はコワーキングスペース [[ココタネ|http://www.cocotane.com/]] (新浜松駅徒歩1分) です。
   * [[参加者募集(DoorKeeper)|http://hmrb.doorkeeper.jp/events/14153]] (終了) 出席者9名
   * [[もくもく課題(2014/09)]]
   * [[議事録(43)]]
+  * 会場はコワーキングスペース [[ココタネ|http://www.cocotane.com/]] (新浜松駅徒歩1分) です。
 
 * Hamamatsu.rb#42: 2014/08/06(水)
   * [[参加者募集(DoorKeeper)|http://hmrb.doorkeeper.jp/events/13439]] (終了) 出席者13名
@@ -70,9 +80,9 @@
   * [[議事録(36)]]
 
 * Hamamatsu.rb#35: 2014/01/15(水) 
-  * 一般的な始業3日目は辛かろうと、今回は第3水曜日です。ご注意ください
   * [[参加者募集(DoorKeeper)|http://hmrb.doorkeeper.jp/events/7727]] (終了) 出席者9名
   * [[議事録(35)]]
+  * 一般的な始業3日目は辛かろうと、今回は第3水曜日です。ご注意ください
 
 * Hamamatsu.rb#34: 2013/12/11(水)
   * [[参加者募集(DoorKeeper)|http://hmrb.doorkeeper.jp/events/7284]] (終了) 出席者11名
@@ -95,10 +105,10 @@
   * [[議事録(31)]]
 
 * Hamamatsu.rb#30: 2013/08/07(水)
-  * 第2水曜日がお盆休み直球どまん中ストライクアウッのため、8月は第1水曜日になりました
   * [[参加者募集(DoorKeeper)|http://hmrb.doorkeeper.jp/events/4989]] (終了) 出席者9名
   * [[Coding Dojo(7)]]
   * [[議事録(30)これからのHamamatsu.rbについて]]
+  * 第2水曜日がお盆休み直球どまん中ストライクアウッのため、8月は第1水曜日になりました
 
 * Hamamatsu.rb#29: 2013/07/10(水)
   * [[参加者募集(ATND)|http://atnd.org/events/40564]] (終了) 出席者13名
