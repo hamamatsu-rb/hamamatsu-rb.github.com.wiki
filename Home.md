@@ -25,7 +25,7 @@
 * Hamamatsu.rb#46: 2014/12/10(水)
   * [[参加者募集(DoorKeeper)|http://hmrb.doorkeeper.jp/events/xxxxx]] (準備中)
   * [[議事録(46)]]
-  * 形態は検討中です。忘年LT大会とか、ドキッ! Rubyistだらけのプレゼント交換会、とか
+  * 形式は検討中です。忘年LT大会とか、ドキッ! Rubyistだらけのプレゼント交換会、とか
 
 * Hamamatsu.rb#45: 2014/11/12(水)
   * [[参加者募集(DoorKeeper)|http://hmrb.doorkeeper.jp/events/16662]]
