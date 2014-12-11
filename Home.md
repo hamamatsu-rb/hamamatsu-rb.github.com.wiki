@@ -24,7 +24,7 @@
 
 * Hamamatsu.rb#47: 2015/01/01/07(水) (仮)
   * [[参加者募集(DoorKeeper)|http://hmrb.doorkeeper.jp/events/xxxxx]] (準備中)
-  * [[議事録(46)]]
+  * [[議事録(47)]]
   * 新年会
 
 * Hamamatsu.rb#46: 2014/12/10(水)
