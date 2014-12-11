@@ -22,13 +22,18 @@
 
 毎月第2水曜日の19:00から約2時間の勉強会を定期的に開催しています。
 
-* Hamamatsu.rb#46: 2014/12/10(水)
+* Hamamatsu.rb#47: 2015/01/01/07(水) (仮)
   * [[参加者募集(DoorKeeper)|http://hmrb.doorkeeper.jp/events/xxxxx]] (準備中)
   * [[議事録(46)]]
-  * 形式は検討中です。忘年LT大会とか、ドキッ! Rubyistだらけのプレゼント交換会、とか
+  * 新年会
+
+* Hamamatsu.rb#46: 2014/12/10(水)
+  * [[参加者募集(DoorKeeper)|http://hmrb.doorkeeper.jp/events/17698]] (終了) 出席者11名
+  * [[議事録(46)]]
+  * ドキッ! Rubyistだらけのプレゼント交換会、LT大会
 
 * Hamamatsu.rb#45: 2014/11/12(水)
-  * [[参加者募集(DoorKeeper)|http://hmrb.doorkeeper.jp/events/16662]]
+  * [[参加者募集(DoorKeeper)|http://hmrb.doorkeeper.jp/events/16662]] (終了) 出席者10名
   * [[議事録(45)]]
   * 会場は駅南徒歩10分のJOKAFE(静岡県浜松市中区海老塚2-18-28-1)です
 
