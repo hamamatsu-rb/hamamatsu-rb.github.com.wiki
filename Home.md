@@ -23,9 +23,9 @@
 毎月第2水曜日の19:00から約2時間の勉強会を定期的に開催しています。
 
 * Hamamatsu.rb#47: 2015/01/01/14(水)
-  * [[参加者募集(DoorKeeper)|http://hmrb.doorkeeper.jp/events/xxxxx]] (準備中)
+  * [[参加者募集(DoorKeeper)|http://hmrb.doorkeeper.jp/events/19069]]
   * [[議事録(47)]]
-  * 新年会
+  * 新年会(静岡県浜松市中区千歳町76-2 御膳房)
 
 * Hamamatsu.rb#46: 2014/12/10(水)
   * [[参加者募集(DoorKeeper)|http://hmrb.doorkeeper.jp/events/17698]] (終了) 出席者11名
