@@ -24,9 +24,9 @@
 
 * Hamamatsu.rb#48: 2015/01/02/04(水)
   * 2月は第2水曜日が祝日にあたるため、前倒しして開催します
-  * [[参加者募集(DoorKeeper)|http://hmrb.doorkeeper.jp/events/xxxxx]] (作成中)
+  * [[参加者募集(DoorKeeper)|http://hmrb.doorkeeper.jp/events/20390]] (参加者募集中)
   * [[議事録(48)]]
-  * hmrk01 ゲストの活動を知らないメンバに紹介者が共有する会(1)
+  * hmrk01 すごいゲスト10名の活動を知らないメンバに紹介者が共有する会(1)
   * 会場未定
 
 * Hamamatsu.rb#47: 2015/01/01/14(水)
