@@ -22,19 +22,24 @@
 
 毎月第2水曜日の19:00から約2時間の勉強会を定期的に開催しています。
 
-* Hamamatsu.rb#49: 2015/01/03/11(水)
-  * [[参加者募集(DoorKeeper)|http://hmrb.doorkeeper.jp/events/20822]] (募集中)
+* Hamamatsu.rb#50: 2015/04/08(水)
+  * [[参加者募集(DoorKeeper)|http://hmrb.doorkeeper.jp/events/xxxxx]] (準備中)
   * [[議事録(49)]]
   * 鴨江アートセンター(旧鴨江別館)
 
-* Hamamatsu.rb#48: 2015/01/02/04(水)
+* Hamamatsu.rb#49: 2015/03/11(水)
+  * [[参加者募集(DoorKeeper)|http://hmrb.doorkeeper.jp/events/20822]] (終了) 出席者14名
+  * [[議事録(49)]]
+  * 鴨江アートセンター(旧鴨江別館)
+
+* Hamamatsu.rb#48: 2015/02/04(水)
   * 2月は第2水曜日が祝日にあたるため、前倒しして開催します
   * [[参加者募集(DoorKeeper)|http://hmrb.doorkeeper.jp/events/20390]] (終了) 出席者13名
   * [[議事録(48)]]
   * hmrk01 イカしたゲスト10名の活動を紹介者が共有する会(1)
   * 流浪の勉強会ハマルビ倶楽部、今回の会場は鴨江アートセンター(旧鴨江別館)201です。
 
-* Hamamatsu.rb#47: 2015/01/01/14(水)
+* Hamamatsu.rb#47: 2015/01/14(水)
   * [[参加者募集(DoorKeeper)|http://hmrb.doorkeeper.jp/events/19069]] (終了) 出席者9名
   * [[議事録(47)]]
   * 新年会(静岡県浜松市中区千歳町76-2 御膳房)
