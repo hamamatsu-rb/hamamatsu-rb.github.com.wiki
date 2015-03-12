@@ -24,7 +24,7 @@
 
 * Hamamatsu.rb#50: 2015/04/08(水)
   * [[参加者募集(DoorKeeper)|http://hmrb.doorkeeper.jp/events/xxxxx]] (準備中)
-  * [[議事録(49)]]
+  * [[議事録(50)]]
   * 鴨江アートセンター(旧鴨江別館)
 
 * Hamamatsu.rb#49: 2015/03/11(水)
