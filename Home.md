@@ -22,10 +22,20 @@
 
 毎月第2水曜日の19:00から約2時間の勉強会を定期的に開催しています。
 
-* Hamamatsu.rb#50: 2015/04/08(水)
+* Hamamatsu.rb#52: 2015/05/13(水)
   * [[参加者募集(DoorKeeper)|http://hmrb.doorkeeper.jp/events/xxxxx]] (準備中)
-  * [[議事録(50)]]
+  * [[議事録(52)]]
   * 鴨江アートセンター(旧鴨江別館)
+
+* Hamamatsu.rb#51: 2015/04/08(水)
+  * [[参加者募集(DoorKeeper)|http://hmrb.doorkeeper.jp/events/22614]] (終了) 参加者9名
+  * [[議事録(51)]]
+  * 鴨江アートセンター(旧鴨江別館)
+
+* Hamamatsu.rb#50: 2015/03/28(土)
+  * [[参加者募集(DoorKeeper)|https://hmrb.doorkeeper.jp/events/20962]] (終了) 参加者94名
+  * ついでに[[浜松Ruby会議01|http://regional.rubykaigi.org/hamamatsu01/]]もおこないます
+  * アクトシティ浜松研修交流センター62会議室
 
 * Hamamatsu.rb#49: 2015/03/11(水)
   * [[参加者募集(DoorKeeper)|http://hmrb.doorkeeper.jp/events/20822]] (終了) 出席者14名
