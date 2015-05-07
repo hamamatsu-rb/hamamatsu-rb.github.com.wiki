@@ -22,7 +22,7 @@
 毎月第2水曜日の19:00から約2時間の勉強会を定期的に開催しています。
 
 * Hamamatsu.rb#52: 2015/05/13(水)
-  * [[参加者募集(DoorKeeper)|http://hmrb.doorkeeper.jp/events/xxxxx]] (準備中)
+  * [[参加者募集(DoorKeeper)|https://hmrb.doorkeeper.jp/events/23526]] 
   * [[議事録(52)]]
   * 鴨江アートセンター(旧鴨江別館)
 
