@@ -27,7 +27,7 @@
 * Hamamatsu.rb#53: 2015/06/10(水)
   * [[参加者募集(DoorKeeper)|https://hmrb.doorkeeper.jp/events/xxxxx]] (準備中) 
   * [[議事録(53)]]
-  * 場所: [[鴨江アートセンター(旧鴨江別館)|http://www.kamoeartcenter.org/]]
+  * 場所: [[鴨江アートセンター|http://www.kamoeartcenter.org/]] (旧鴨江別館)
 
 * Hamamatsu.rb#52: 2015/05/13(水)
   * [[参加者募集(DoorKeeper)|https://hmrb.doorkeeper.jp/events/23526]] (終了) 参加者8名 
