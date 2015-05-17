@@ -2,14 +2,16 @@
 * [[参加のしおり]]
 * [[ポジションペーパー]]
 * [[定例会進行ガイドライン]] 
-* [[Group Talk進行ガイドライン]] 
+* [[Group Talk進行ガイドライン]]
+* Coding Kata^2
+  * [[ネタ帳]]
+  * [[ネタ帳(済み)]] 
 * [[Coding Dojoガイドライン]]
   * [[課題リスト]]
 * [[テンプレート]]
   * [[テンプレート::メタプログラミングRuby第n章]]
   * [[テンプレート::議事録(n)]]
   * [[ATNDテンプレート]]
-
 
 ## 浜松Ruby会議
 
@@ -22,8 +24,13 @@
 
 毎月第2水曜日の19:00から約2時間の勉強会を定期的に開催しています。
 
+* Hamamatsu.rb#53: 2015/06/10(水)
+  * [[参加者募集(DoorKeeper)|https://hmrb.doorkeeper.jp/events/25229]] (募集中!) 
+  * [[議事録(53)]]
+  * 場所: [[鴨江アートセンター|http://www.kamoeartcenter.org/]] (旧鴨江別館)
+
 * Hamamatsu.rb#52: 2015/05/13(水)
-  * [[参加者募集(DoorKeeper)|http://hmrb.doorkeeper.jp/events/xxxxx]] (準備中)
+  * [[参加者募集(DoorKeeper)|https://hmrb.doorkeeper.jp/events/23526]] (終了) 参加者8名 
   * [[議事録(52)]]
   * 鴨江アートセンター(旧鴨江別館)
 
@@ -296,3 +303,4 @@
 
 ## その他
 * [[SandBox]]
+* [[ネタ帳]]
