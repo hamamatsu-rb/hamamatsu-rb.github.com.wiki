@@ -8,7 +8,7 @@
 - 2015年7月まで会社員でSEをやっていました（5年間）。
   - メインはiOSアプリ開発(Objective-C, Swift)
   - Androidアプリ開発(Java)
-  - 他にはWindowsアプリ(C#, C++)も少しだけ
+  - Windowsアプリ(C#, C++)
   - サーバサイドは未経験
 
 ##Ruby
