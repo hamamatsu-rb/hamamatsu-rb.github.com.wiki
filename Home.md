@@ -24,8 +24,14 @@
 
 毎月第2水曜日の19:00から約2時間の勉強会を定期的に開催しています。
 
+* Hamamatsu.rb#59: 2015/12/dd(ww) (未定)
+  * [[参加者募集(DoorKeeper)|https://hmrb.doorkeeper.jp/events/xxxxx]] (準備中)
+  * [[議事録(59)]]
+  * Xmas/忘年LTプレゼント交換大会(準備中)
+  * 場所: [[鴨江アートセンター|http://www.kamoeartcenter.org/]]
+
 * Hamamatsu.rb#58: 2015/11/11(水)
-  * [[参加者募集(DoorKeeper)|https://hmrb.doorkeeper.jp/events/33240]] (参加者募集中)
+  * [[参加者募集(DoorKeeper)|https://hmrb.doorkeeper.jp/events/33240]] (終了) 参加者28名(!)
   * [[議事録(58)]]
   * 場所: [[鴨江アートセンター|http://www.kamoeartcenter.org/]]
 
