@@ -24,11 +24,16 @@
 
 毎月第2水曜日の19:00から約2時間の勉強会を定期的に開催しています。
 
-* Hamamatsu.rb#59: 2015/12/dd(ww) (未定)
-  * [[参加者募集(DoorKeeper)|https://hmrb.doorkeeper.jp/events/xxxxx]] (準備中)
+* Hamamatsu.rb#59: 2015/12/09(水)
+  * [[参加者募集(DoorKeeper)|https://hmrb.doorkeeper.jp/events/35297]] (募集中!)
   * [[議事録(59)]]
-  * Xmas/忘年LTプレゼント交換大会(準備中)
-  * 場所: [[鴨江アートセンター|http://www.kamoeartcenter.org/]] (未定)
+  * Xmas/忘年会
+    * 2015ふりかえり
+    * 2016のhmrbでやること
+    * フリーダムなLT大会
+    * プレゼント交換もアルヨ
+  * 会費: 4500円(お料理全9品コース　3000円(税抜)＋飲み放題1500円)
+  * 場所: [[や台ずし 第一通り駅前町|http://tabelog.com/shizuoka/A2202/A220201/22023658/]] (浜松市中区田町329-11 田町NANOビル)
 
 * Hamamatsu.rb#58: 2015/11/11(水)
   * [[参加者募集(DoorKeeper)|https://hmrb.doorkeeper.jp/events/33240]] (終了) 参加者28名(!)
