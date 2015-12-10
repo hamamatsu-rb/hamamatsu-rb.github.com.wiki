@@ -24,8 +24,17 @@
 
 毎月第2水曜日の19:00から約2時間の勉強会を定期的に開催しています。
 
+* Hamamatsu.rb#60: 2016/01/13(水) (予定)
+  * [[参加者募集(DoorKeeper)|https://hmrb.doorkeeper.jp/events/xxxxx]] (調整中)
+  * [[議事録(60)]]
+  * 新年会
+    * 2016のhmrbでやること
+    * フリーダムなLT大会
+  * 会費: 未定
+  * 場所: 未定
+
 * Hamamatsu.rb#59: 2015/12/09(水)
-  * [[参加者募集(DoorKeeper)|https://hmrb.doorkeeper.jp/events/35297]] (募集中!)
+  * [[参加者募集(DoorKeeper)|https://hmrb.doorkeeper.jp/events/35297]] (終了) 参加者16名
   * [[議事録(59)]]
   * Xmas/忘年会
     * 2015ふりかえり
