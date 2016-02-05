@@ -28,14 +28,20 @@
 
 毎月第2水曜日の19:00から約2時間の勉強会を定期的に開催しています。
 
+* Hamamatsu.rb#61: 2016/02/10(水) (予定)
+  * [[参加者募集(DoorKeeper)|https://hmrb.doorkeeper.jp/events/38445]] (調整中)
+  * [[議事録(61)]]
+  * RubyやRailsでリファクタリングに使えそうなイディオムとか便利メソッドとか
+  * 場所: [[鴨江アートセンター|http://www.kamoeartcenter.org/]]
+
 * Hamamatsu.rb#60: 2016/01/13(水) (予定)
-  * [[参加者募集(DoorKeeper)|https://hmrb.doorkeeper.jp/events/xxxxx]] (調整中)
+  * [[参加者募集(DoorKeeper)|https://hmrb.doorkeeper.jp/events/36731]] (調整中)
   * [[議事録(60)]]
   * 新年会
     * 2016のhmrbでやること
     * フリーダムなLT大会
-  * 会費: 未定
-  * 場所: 未定
+  * 会費: 3500円
+  * 場所: [[中国料理 揚州厨房|http://tabelog.com/shizuoka/A2202/A220201/22002069/]] (静岡県浜松市中区板屋町111-2 アクトタワー B1F)
 
 * Hamamatsu.rb#59: 2015/12/09(水)
   * [[参加者募集(DoorKeeper)|https://hmrb.doorkeeper.jp/events/35297]] (終了) 参加者16名
