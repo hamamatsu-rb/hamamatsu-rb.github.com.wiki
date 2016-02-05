@@ -34,8 +34,8 @@
   * RubyやRailsでリファクタリングに使えそうなイディオムとか便利メソッドとか
   * 場所: [[鴨江アートセンター|http://www.kamoeartcenter.org/]]
 
-* Hamamatsu.rb#60: 2016/01/13(水) (予定)
-  * [[参加者募集(DoorKeeper)|https://hmrb.doorkeeper.jp/events/36731]] (調整中)
+* Hamamatsu.rb#60: 2016/01/13(水)
+  * [[参加者募集(DoorKeeper)|https://hmrb.doorkeeper.jp/events/36731]] (終了) 参加者12名
   * [[議事録(60)]]
   * 新年会
     * 2016のhmrbでやること
