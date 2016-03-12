@@ -28,8 +28,14 @@
 
 毎月第2水曜日の19:00から約2時間の勉強会を定期的に開催しています。
 
-* Hamamatsu.rb#61: 2016/02/10(水) (予定)
-  * [[参加者募集(DoorKeeper)|https://hmrb.doorkeeper.jp/events/38445]] (調整中)
+* Hamamatsu.rb#62: 2016/03/10(木) (終了)
+  * [[参加者募集(DoorKeeper)|https://hmrb.doorkeeper.jp/events/39368]] 
+  * [[議事録(62)]]
+  * Rubyでプログラミングするときの環境をみんな晒そうぜ
+  * 場所: [[鴨江アートセンター|http://www.kamoeartcenter.org/]]
+
+* Hamamatsu.rb#61: 2016/02/10(水) (終了)
+  * [[参加者募集(DoorKeeper)|https://hmrb.doorkeeper.jp/events/38445]] 
   * [[議事録(61)]]
   * RubyやRailsでリファクタリングに使えそうなイディオムとか便利メソッドとか
   * 場所: [[鴨江アートセンター|http://www.kamoeartcenter.org/]]
