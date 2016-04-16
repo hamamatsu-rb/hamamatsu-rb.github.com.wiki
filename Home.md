@@ -28,6 +28,12 @@
 
 毎月第2水曜日の19:00から約2時間の勉強会を定期的に開催しています。
 
+* Hamamatsu.rb#63: 2016/04/13(水) (終了)
+  * [[参加者募集(DoorKeeper)|https://hmrb.doorkeeper.jp/events/41619]] 
+  * [[議事録(63)]]
+  * ちょっとだけメタプログラミング
+  * 場所: [[鴨江アートセンター|http://www.kamoeartcenter.org/]]
+
 * Hamamatsu.rb#62: 2016/03/10(木) (終了)
   * [[参加者募集(DoorKeeper)|https://hmrb.doorkeeper.jp/events/39368]] 
   * [[議事録(62)]]
