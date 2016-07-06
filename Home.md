@@ -28,33 +28,40 @@
 
 毎月第2水曜日の19:00から約2時間の勉強会を定期的に開催しています。
 
-* 第1回 浜松IT合同勉強会: 2016/06/11(土)
-  * [[参加者募集(conpass)|http://hamamatsu-it.connpass.com/event/32222/]]
+* Hamamatsu.rb#66: 2016/07/13(水)
+  * [[参加者募集(conpass)|https://hmrb.doorkeeper.jp/events/47781]]
+  * [[議事録(66)]]
+  * 場所: [[鴨江アートセンター|http://www.kamoeartcenter.org/]]
+
+* Hamamatsu.rb#65: 2016/06/11(土)
+  * 第1回 浜松IT合同勉強会 
+    * 他4コミュニティと合同勉強会という形で開催しました
+  * [[参加者募集(conpass)|http://hamamatsu-it.connpass.com/event/32222/]] (終了)  参加者47名 (合計)
   * 今月は土曜日開催
   * [[議事録(第1回浜松IT合同勉強会)]]
   * 45分のセミナー形式で各コミュニティが発表。hamamatsu.rbも45分枠
   * 場所：浜松市中区鴨江町1番地 鴨江アートセンター 206号室
 
-* Hamamatsu.rb#64: 2016/05/11(水) (終了)
-  * [[参加者募集(DoorKeeper)|https://hmrb.doorkeeper.jp/events/44523]] 
+* Hamamatsu.rb#64: 2016/05/11(水)
+  * [[参加者募集(DoorKeeper)|https://hmrb.doorkeeper.jp/events/44523]] (終了)  参加者11名
   * [[議事録(64)]]
   * RSpec
   * 場所: [[鴨江アートセンター|http://www.kamoeartcenter.org/]]
 
-* Hamamatsu.rb#63: 2016/04/13(水) (終了)
-  * [[参加者募集(DoorKeeper)|https://hmrb.doorkeeper.jp/events/41619]] 
+* Hamamatsu.rb#63: 2016/04/13(水)
+  * [[参加者募集(DoorKeeper)|https://hmrb.doorkeeper.jp/events/41619]] (終了) 参加者11名
   * [[議事録(63)]]
   * ちょっとだけメタプログラミング
   * 場所: [[鴨江アートセンター|http://www.kamoeartcenter.org/]]
 
-* Hamamatsu.rb#62: 2016/03/10(木) (終了)
-  * [[参加者募集(DoorKeeper)|https://hmrb.doorkeeper.jp/events/39368]] 
+* Hamamatsu.rb#62: 2016/03/10(木)
+  * [[参加者募集(DoorKeeper)|https://hmrb.doorkeeper.jp/events/39368]] (終了) 参加者11名
   * [[議事録(62)]]
   * Rubyでプログラミングするときの環境をみんな晒そうぜ
   * 場所: [[鴨江アートセンター|http://www.kamoeartcenter.org/]]
 
-* Hamamatsu.rb#61: 2016/02/10(水) (終了)
-  * [[参加者募集(DoorKeeper)|https://hmrb.doorkeeper.jp/events/38445]] 
+* Hamamatsu.rb#61: 2016/02/10(水)
+  * [[参加者募集(DoorKeeper)|https://hmrb.doorkeeper.jp/events/38445]] (終了) 参加者15名
   * [[議事録(61)]]
   * RubyやRailsでリファクタリングに使えそうなイディオムとか便利メソッドとか
   * 場所: [[鴨江アートセンター|http://www.kamoeartcenter.org/]]
@@ -385,3 +392,5 @@
 ## その他
 * [[SandBox]]
 * [[ネタ帳]]
+
+
