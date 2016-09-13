@@ -28,6 +28,9 @@
 
 毎月第2水曜日の19:00から約2時間の勉強会を定期的に開催しています。
 
+* Hamamatsu.rb#68: 2016/9/14(水)
+  * [[RubyでWebスクレイピング]]
+
 * Hamamatsu.rb#67: 2016/8/4(水)
   * [[参加者募集(doorkeeper)|https://hmrb.doorkeeper.jp/events/50337]](終了)
   * [[議事録(67)]]
