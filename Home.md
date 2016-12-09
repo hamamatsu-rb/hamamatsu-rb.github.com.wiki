@@ -28,11 +28,18 @@
 
 毎月第2水曜日の19:00から約2時間の勉強会を定期的に開催しています。
 
+* Hamamatsu.rb#71: 2016/12/14(水)
+  * [[参加者募集(doorkeeper)|https://hmrb.doorkeeper.jp/events/54909]]
+  * 内容: さようなら2016、こんにちは2017(今年のふりかえりと来年の計画) 
+  * 場所: [[鴨江アートセンター|http://www.kamoeartcenter.org/]]
+  * 会費: 350円
+  * [[議事録(71)]]
+
 * Hamamatsu.rb#70: 2016/11/26(土)
   * 第2回 浜松IT合同勉強会
     * 他4コミュニティと合同勉強会という形で開催します
-  * [[参加者募集(connpass)|http://hamamatsu-it.connpass.com/event/42201/]] (募集中)
-    *  [[懇親会(connpass)|http://hamamatsu-it.connpass.com/event/42202/]]もあります
+  * [[参加者募集(connpass)|http://hamamatsu-it.connpass.com/event/42201/]] (終了) 参加者21名(合計)
+    *  [[懇親会(connpass)|http://hamamatsu-it.connpass.com/event/42202/]]もあります(忘年会も兼ねます)
   * 今回はLT大会です
   * 場所：[[鴨江アートセンター|http://www.kamoeartcenter.org/]]
 
