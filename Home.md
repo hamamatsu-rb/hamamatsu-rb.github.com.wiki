@@ -30,11 +30,10 @@
 
 * Hamamatsu.rb#72: 2017/01/11(水)
   * 参加者募集(doorkeeper)
-  * [[議事録(72)]]
-  * 新年会
-    * 2017のhmrbでやること
-  * 会費: 未定
+  * 内容: 新年会
   * 場所: [[中国料理 揚州厨房|http://tabelog.com/shizuoka/A2202/A220201/22002069/]] (静岡県浜松市中区板屋町111-2 アクトタワー B1F)
+  * 会費: 未定
+  * [[議事録(72)]]
 
 * Hamamatsu.rb#71: 2016/12/14(水)
   * [[参加者募集(doorkeeper)|https://hmrb.doorkeeper.jp/events/54909]]
