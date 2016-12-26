@@ -29,7 +29,7 @@
 毎月第2水曜日の19:00から約2時間の勉強会を定期的に開催しています。
 
 * Hamamatsu.rb#72: 2017/01/11(水)
-  * 参加者募集(doorkeeper)
+  * [[参加者募集(doorkeeper)|https://hmrb.doorkeeper.jp/events/55574]]
   * 内容: 新年会
   * 場所: [[中国料理 揚州厨房|http://tabelog.com/shizuoka/A2202/A220201/22002069/]] (静岡県浜松市中区板屋町111-2 アクトタワー B1F)
   * 会費: 未定
