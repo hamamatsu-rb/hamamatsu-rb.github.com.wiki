@@ -28,6 +28,13 @@
 
 毎月第2水曜日の19:00から約2時間の勉強会を定期的に開催しています。
 
+* Hamamatsu.rb#73: 2017/02/8(水)
+  * [[参加者募集(doorkeeper)|https://hmrb.doorkeeper.jp/events/56839]]
+  * 内容: Railsチュートリアル
+  * 場所: 鴨江アートセンター
+  * 会費: 350円
+  * [[議事録(73)]]
+
 * Hamamatsu.rb#72: 2017/01/11(水)
   * [[参加者募集(doorkeeper)|https://hmrb.doorkeeper.jp/events/55574]]
   * 内容: 新年会
