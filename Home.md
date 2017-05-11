@@ -28,6 +28,13 @@
 
 毎月第2水曜日の19:00から約2時間の勉強会を定期的に開催しています。
 
+* Hamamatsu.rb#76: 2017/05/10(水)
+  * [[参加者募集(doorkeeper)|https://hmrb.doorkeeper.jp/events/59621]]
+  * 内容: 検討中
+  * 場所: 鴨江アートセンター
+  * 会費: 350円
+  * [[議事録(76)]]
+
 * Hamamatsu.rb#75: 2017/04/12(水)
   * [[参加者募集(doorkeeper)|https://hmrb.doorkeeper.jp/events/58602]]
   * 内容: 検討中
