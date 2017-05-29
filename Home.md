@@ -96,11 +96,13 @@
 
 * Hamamatsu.rb#67: 2016/8/4(水)
   * [[参加者募集(doorkeeper)|https://hmrb.doorkeeper.jp/events/50337]](終了) 参加者14名
+  * 内容: GitとGithub勉強会
   * [[議事録(67)]]
   * 場所: [[鴨江アートセンター|http://www.kamoeartcenter.org/]]
 
 * Hamamatsu.rb#66: 2016/07/13(水)
   * [[参加者募集(conpass)|https://hmrb.doorkeeper.jp/events/47781]](終了) 参加者10名
+  * 内容: 2016年上半期の振り返り
   * [[議事録(66)]]
   * 場所: [[鴨江アートセンター|http://www.kamoeartcenter.org/]]
 
