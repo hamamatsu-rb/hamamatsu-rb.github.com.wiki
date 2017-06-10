@@ -28,6 +28,14 @@
 
 毎月第2水曜日の19:00から約2時間の勉強会を定期的に開催しています。
 
+* Hamamatsu.rb#77: 2017/06/10(土)
+  * 会費: 500円(学生/無職の方は無料)
+  * [[参加者募集(connpass)|http://hamamatsu-it.connpass.com/event/56501/]] 
+    *  [[懇親会(connpass)|http://hamamatsu-it.connpass.com/event/58539/]]もあります
+  * 今回は[[金沢ざっくばらん会|https://www.facebook.com/itzakkubarankai/]] とのコラボ企画。両会場をネットでつないだLT大会です
+  * 場所：[[鴨江アートセンター|http://www.kamoeartcenter.org/]]
+  * [[議事録(77)]]
+
 * Hamamatsu.rb#76: 2017/05/10(水)
   * [[参加者募集(doorkeeper)|https://hmrb.doorkeeper.jp/events/59621]]
   * 内容: 検討中
@@ -465,5 +473,6 @@
 ## その他
 * [[SandBox]]
 * [[ネタ帳]]
+
 
 
