@@ -19,8 +19,6 @@
 
 ## 浜松Ruby会議
 
-随時更新していきます。
-
 * [[浜松Ruby会議]]
 
 
@@ -37,42 +35,42 @@
   * [[議事録(77)]]
 
 * Hamamatsu.rb#76: 2017/05/10(水)
-  * [[参加者募集(doorkeeper)|https://hmrb.doorkeeper.jp/events/59621]]
-  * 内容: 検討中
+  * [[参加者募集(doorkeeper)|https://hmrb.doorkeeper.jp/events/59621]] (終了) 参加者15名
+  * 内容: [[smalruby|https://github.com/smalruby]]
   * 場所: 鴨江アートセンター
   * 会費: 350円
   * [[議事録(76)]]
 
 * Hamamatsu.rb#75: 2017/04/12(水)
-  * [[参加者募集(doorkeeper)|https://hmrb.doorkeeper.jp/events/58602]]
-  * 内容: 検討中
+  * [[参加者募集(doorkeeper)|https://hmrb.doorkeeper.jp/events/58602]] (終了) 参加者11名
+  * 内容: いろんな言語でHello, World!
   * 場所: 鴨江アートセンター
   * 会費: 350円
   * [[議事録(75)]]
 
 * Hamamatsu.rb#74: 2017/03/08(水)
-  * [[参加者募集(doorkeeper)|https://hmrb.doorkeeper.jp/events/58207]]
+  * [[参加者募集(doorkeeper)|https://hmrb.doorkeeper.jp/events/58207]] (終了) 参加者10名
   * 内容: 続・Railsチュートリアル
   * 場所: 鴨江アートセンター
   * 会費: 400円
   * [[議事録(74)]]
 
 * Hamamatsu.rb#73: 2017/02/8(水)
-  * [[参加者募集(doorkeeper)|https://hmrb.doorkeeper.jp/events/56839]]
+  * [[参加者募集(doorkeeper)|https://hmrb.doorkeeper.jp/events/56839]] (終了) 参加者6名
   * 内容: Railsチュートリアル
   * 場所: 鴨江アートセンター
   * 会費: 350円
   * [[議事録(73)]]
 
 * Hamamatsu.rb#72: 2017/01/11(水)
-  * [[参加者募集(doorkeeper)|https://hmrb.doorkeeper.jp/events/55574]]
+  * [[参加者募集(doorkeeper)|https://hmrb.doorkeeper.jp/events/55574]] (終了) 参加者11名
   * 内容: 新年会
+  * 会費: 3500円
   * 場所: [[中国料理 揚州厨房|http://tabelog.com/shizuoka/A2202/A220201/22002069/]] (静岡県浜松市中区板屋町111-2 アクトタワー B1F)
-  * 会費: 未定
   * [[議事録(72)]]
 
 * Hamamatsu.rb#71: 2016/12/14(水)
-  * [[参加者募集(doorkeeper)|https://hmrb.doorkeeper.jp/events/54909]]
+  * [[参加者募集(doorkeeper)|https://hmrb.doorkeeper.jp/events/54909]] (終了) 参加者14名
   * 内容: さようなら2016、こんにちは2017(今年のふりかえりと来年の計画) 
   * 場所: [[鴨江アートセンター|http://www.kamoeartcenter.org/]]
   * 会費: 350円
