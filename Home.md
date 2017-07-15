@@ -26,6 +26,12 @@
 
 毎月第2水曜日の19:00から約2時間の勉強会を定期的に開催しています。
 
+* Hamamatsu.rb#78: 2017/07/12(水)
+  * 会費: 350円
+  * [[参加者募集(Doorkeeper)|https://hmrb.doorkeeper.jp/events/62057]] 
+  * 場所：[[鴨江アートセンター|http://www.kamoeartcenter.org/]]
+  * [[議事録(78)]]
+
 * Hamamatsu.rb#77: 2017/06/10(土)
   * 会費: 500円(学生/無職の方は無料)
   * [[参加者募集(connpass)|http://hamamatsu-it.connpass.com/event/56501/]] 
