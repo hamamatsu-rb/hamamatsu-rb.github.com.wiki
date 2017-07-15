@@ -26,6 +26,13 @@
 
 毎月第2水曜日の19:00から約2時間の勉強会を定期的に開催しています。
 
+* Hamamatsu.rb#79: 2017/08/09(水)
+  * 会費: 350円
+  * 内容：モブプログラミング
+  * [[参加者募集(Doorkeeper)|https://hmrb.doorkeeper.jp/events/63002]] 
+  * 場所：[[鴨江アートセンター|http://www.kamoeartcenter.org/]]
+  * [[議事録(79)]]
+
 * Hamamatsu.rb#78: 2017/07/12(水)
   * 会費: 350円
   * [[参加者募集(Doorkeeper)|https://hmrb.doorkeeper.jp/events/62057]] 
