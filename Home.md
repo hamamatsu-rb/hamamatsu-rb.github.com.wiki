@@ -29,7 +29,7 @@
 * Hamamatsu.rb#80: 2017/09/13(水)
   * 会費: 350円
   * 内容：モブプログラミング
-  * [[参加者募集(Doorkeeper)|準備中]] 
+  * 参加者募集(Doorkeeper)準備中 
   * 場所：[[鴨江アートセンター|http://www.kamoeartcenter.org/]]
   * [[議事録(80)]]
 
