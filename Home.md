@@ -29,26 +29,26 @@
 * Hamamatsu.rb#80: 2017/09/13(水)
   * 会費: 350円
   * 内容：モブプログラミング
-  * 参加者募集(Doorkeeper)準備中 
+  * [[参加者募集(Doorkeeper)|https://hmrb.doorkeeper.jp/events/63981]]
   * 場所：[[鴨江アートセンター|http://www.kamoeartcenter.org/]]
   * [[議事録(80)]]
 
 * Hamamatsu.rb#79: 2017/08/09(水)
   * 会費: 350円
   * 内容：モブプログラミング
-  * [[参加者募集(Doorkeeper)|https://hmrb.doorkeeper.jp/events/63002]] 
+  * [[参加者募集(Doorkeeper)|https://hmrb.doorkeeper.jp/events/63002]]  (終了) 参加者7名
   * 場所：[[鴨江アートセンター|http://www.kamoeartcenter.org/]]
   * [[議事録(79)]]
 
 * Hamamatsu.rb#78: 2017/07/12(水)
   * 会費: 350円
-  * [[参加者募集(Doorkeeper)|https://hmrb.doorkeeper.jp/events/62057]] 
+  * [[参加者募集(Doorkeeper)|https://hmrb.doorkeeper.jp/events/62057]]  (終了) 参加者7名
   * 場所：[[鴨江アートセンター|http://www.kamoeartcenter.org/]]
   * [[議事録(78)]]
 
 * Hamamatsu.rb#77: 2017/06/10(土)
   * 会費: 500円(学生/無職の方は無料)
-  * [[参加者募集(connpass)|http://hamamatsu-it.connpass.com/event/56501/]] 
+  * [[参加者募集(connpass)|http://hamamatsu-it.connpass.com/event/56501/]] (終了) 参加者26名
     *  [[懇親会(connpass)|http://hamamatsu-it.connpass.com/event/58539/]]もあります
   * 今回は[[金沢ざっくばらん会|https://www.facebook.com/itzakkubarankai/]] とのコラボ企画。両会場をネットでつないだLT大会です
   * 場所：[[鴨江アートセンター|http://www.kamoeartcenter.org/]]
