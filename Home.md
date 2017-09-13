@@ -31,8 +31,10 @@
   * 協賛: エアーズ株式会社(会場およびDoorkeeper費)
   * 内容：モブプログラミング(Rails Tutorial)
   * [[参加者募集(Doorkeeper)|https://hmrb.doorkeeper.jp/events/xxxxx]]  (作成中)
-  * 場所： エアーズ株式会社 浜松オフィス
+<!--
+    * 場所： エアーズ株式会社 浜松オフィス
     * [[静岡県浜松市中区伝馬町３１２−３２ 浜松シティビル7F|https://goo.gl/maps/WbyuKiTjVSy]]
+-->
   * [[議事録(81)]]
 
 * Hamamatsu.rb#80: 2017/09/13(水)
