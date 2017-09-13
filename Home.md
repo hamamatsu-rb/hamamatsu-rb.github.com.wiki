@@ -26,22 +26,32 @@
 
 毎月第2水曜日の19:00から約2時間の勉強会を定期的に開催しています。
 
+* Hamamatsu.rb#81: 2017/10/11(水)
+  * 会費: 350円
+  * 協賛: エアーズ株式会社(会場およびDoorkeeper費)
+  * 内容：モブプログラミング(Rails Tutorial)
+  * [[参加者募集(Doorkeeper)|https://hmrb.doorkeeper.jp/events/xxxxx]]  (作成中)
+  * 場所： エアーズ株式会社 浜松オフィス
+    * 静岡県浜松市中区伝馬町３１２−３２ 浜松シティビル7F
+  * [[議事録(81)]]
+
 * Hamamatsu.rb#80: 2017/09/13(水)
   * 会費: 350円
-  * 内容：モブプログラミング
-  * [[参加者募集(Doorkeeper)|https://hmrb.doorkeeper.jp/events/63981]]
+  * 内容：モブプログラミング(Rails Tutorial)
+  * [[参加者募集(Doorkeeper)|https://hmrb.doorkeeper.jp/events/63981]]  (終了) 参加者12名
   * 場所：[[鴨江アートセンター|http://www.kamoeartcenter.org/]]
   * [[議事録(80)]]
 
 * Hamamatsu.rb#79: 2017/08/09(水)
   * 会費: 350円
-  * 内容：モブプログラミング
+  * 内容：モブプログラミング(Rails Girl 2)
   * [[参加者募集(Doorkeeper)|https://hmrb.doorkeeper.jp/events/63002]]  (終了) 参加者7名
   * 場所：[[鴨江アートセンター|http://www.kamoeartcenter.org/]]
   * [[議事録(79)]]
 
 * Hamamatsu.rb#78: 2017/07/12(水)
   * 会費: 350円
+  * 内容：モブプログラミング(Rails Girl 1)
   * [[参加者募集(Doorkeeper)|https://hmrb.doorkeeper.jp/events/62057]]  (終了) 参加者7名
   * 場所：[[鴨江アートセンター|http://www.kamoeartcenter.org/]]
   * [[議事録(78)]]
