@@ -26,10 +26,19 @@
 
 毎月第2水曜日の19:00から約2時間の勉強会を定期的に開催しています。
 
+* Hamamatsu.rb#83: 2017/12/16(土)
+  * 第4回 浜松IT合同勉強会 という形で開催します
+  * [[参加者募集(Connpass)|https://hamamatsu-it.connpass.com/event/71692/]]
+  * 会費: 1000円(会場費・軽食)
+  * 内容：LT大会
+  * 場所： ジャズバー不二丘2F
+    * 浜松市中区肴町318-7
+  * [[懇親会|https://hamamatsu-it.connpass.com/event/72815/]] もあります
+
 * Hamamatsu.rb#82: 2017/11/08(水)
   * 会費: 無料
   * 内容：モブプログラミング(Rails Tutorial)
-  * [[参加者募集(Doorkeeper)|https://hmrb.doorkeeper.jp/events/xxxx]]
+  * [[参加者募集(Doorkeeper)|https://hmrb.doorkeeper.jp/events/66264]] (終了) 参加者9名
   * 場所： エアーズ株式会社 浜松オフィス(2017/10開設予定)
     * [[静岡県浜松市中区伝馬町312-32 浜松シティビル7F|https://goo.gl/maps/WbyuKiTjVSy]]
   * 協賛: エアーズ株式会社(会場およびDoorkeeper費)
