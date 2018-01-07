@@ -26,9 +26,17 @@
 
 毎月第2水曜日の19:00から約2時間の勉強会を定期的に開催しています。
 
+* Hamamatsu.rb#84: 2018/01/12(金)
+  * [[参加者募集(Doorkeeper)|https://hmrb.doorkeeper.jp/events/69305]]
+    * 申込〆切: 1/10(水) 23:00
+  * 会費: 4000円(目安)
+  * 内容: 2018年新年会
+  * 場所: [[イタリアン酒場 GAKU|https://www.hotpepper.jp/strJ001040278/]]
+    * 静岡県浜松市中区鍛冶町320‐23 Q:FACE3F
+
 * Hamamatsu.rb#83: 2017/12/16(土)
   * 第4回 浜松IT合同勉強会 という形で開催します
-  * [[参加者募集(Connpass)|https://hamamatsu-it.connpass.com/event/71692/]]
+  * [[参加者募集(Connpass)|https://hamamatsu-it.connpass.com/event/71692/]] (終了) 参加者20名
   * 会費: 1000円(会場費・軽食)
   * 内容：LT大会
   * 場所： ジャズバー不二丘2F
