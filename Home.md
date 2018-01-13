@@ -27,7 +27,7 @@
 毎月第2水曜日の19:00から約2時間の勉強会を定期的に開催しています。
 
 * Hamamatsu.rb#84: 2018/01/12(金)
-  * [[参加者募集(Doorkeeper)|https://hmrb.doorkeeper.jp/events/69305]]
+  * [[参加者募集(Doorkeeper)|https://hmrb.doorkeeper.jp/events/69305]]  (終了) 参加者5名
     * 申込〆切: 1/10(水) 23:00
   * 会費: 4000円(目安)
   * 内容: 2018年新年会
