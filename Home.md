@@ -26,6 +26,15 @@
 
 毎月第2水曜日の19:00から約2時間の勉強会を定期的に開催しています。
 
+* Hamamatsu.rb#85: 2018/02/14(水)
+  * [[参加者募集(Doorkeeper)|https://hmrb.doorkeeper.jp/events/69680]]
+  * 内容: ビブリオバトル(観戦のみの参加もOK)
+  * 場所： エアーズ株式会社 浜松オフィス
+    * [[静岡県浜松市中区伝馬町312-32 浜松シティビル7F|https://goo.gl/maps/WbyuKiTjVSy]]
+  * 会費: 無料
+  * 協賛: エアーズ株式会社(会場およびDoorkeeper費)
+  * [[議事録(85)]]
+
 * Hamamatsu.rb#84: 2018/01/12(金)
   * [[参加者募集(Doorkeeper)|https://hmrb.doorkeeper.jp/events/69305]]  (終了) 参加者5名
     * 申込〆切: 1/10(水) 23:00
