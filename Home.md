@@ -26,35 +26,35 @@
 
 毎月第2水曜日の19:00から約2時間の勉強会を定期的に開催しています。
 
-* Hamamatsu.rb#87: 2018/04/11(水)
+* Hamamatsu.rb#86: 2018/04/11(水)
   * [[参加者募集(Doorkeeper)|https://hmrb.doorkeeper.jp/events/72617]] (募集中)
   * 内容: [[「プロを目指す人のためのRuby入門」|https://ruby-book.jnito.com/]] 読書会 2-3章
   * 場所： エアーズ株式会社 浜松オフィス
     * [[静岡県浜松市中区伝馬町312-32 浜松シティビル7F|https://goo.gl/maps/WbyuKiTjVSy]]
   * 会費: 無料
   * 協賛: エアーズ株式会社(会場およびDoorkeeper費)
-  * [[議事録(87)]]
+  * [[議事録(86)]]
 
-* Hamamatsu.rb#86: 2018/03/14(水)
+* Hamamatsu.rb#85: 2018/03/14(水)
   * [[参加者募集(Doorkeeper)|https://hmrb.doorkeeper.jp/events/71489]] (終了) 参加者10名
   * 内容: 4月からの課題図書選定
   * 場所： エアーズ株式会社 浜松オフィス
     * [[静岡県浜松市中区伝馬町312-32 浜松シティビル7F|https://goo.gl/maps/WbyuKiTjVSy]]
   * 会費: 無料
   * 協賛: エアーズ株式会社(会場およびDoorkeeper費)
-  * [[議事録(86)]]
+  * [[議事録(85)]]
 
-* Hamamatsu.rb#85: 2018/02/14(水)
+* Hamamatsu.rb#84: 2018/02/14(水)
   * [[参加者募集(Doorkeeper)|https://hmrb.doorkeeper.jp/events/69680]] (終了) 参加者11名
   * 内容: ビブリオバトル(観戦のみの参加もOK)
   * 場所： エアーズ株式会社 浜松オフィス
     * [[静岡県浜松市中区伝馬町312-32 浜松シティビル7F|https://goo.gl/maps/WbyuKiTjVSy]]
   * 会費: 無料
   * 協賛: エアーズ株式会社(会場およびDoorkeeper費)
-  * [[議事録(85)]]
+  * [[議事録(84)]]
 
 
-* Hamamatsu.rb#84: 2018/01/12(金)
+* Hamamatsu.rb#83: 2018/01/12(金)
   * [[参加者募集(Doorkeeper)|https://hmrb.doorkeeper.jp/events/69305]]  (終了) 参加者5名
     * 申込〆切: 1/10(水) 23:00
   * 会費: 4000円(目安)
@@ -62,8 +62,7 @@
   * 場所: [[イタリアン酒場 GAKU|https://www.hotpepper.jp/strJ001040278/]]
     * 静岡県浜松市中区鍛冶町320‐23 Q:FACE3F
 
-* Hamamatsu.rb#83: 2017/12/16(土)
-  * 第4回 浜松IT合同勉強会 という形で開催します
+* 第4回 浜松IT合同勉強会: 2017/12/16(土)
   * [[参加者募集(Connpass)|https://hamamatsu-it.connpass.com/event/71692/]] (終了) 参加者20名
   * 会費: 1000円(会場費・軽食)
   * 内容：LT大会
