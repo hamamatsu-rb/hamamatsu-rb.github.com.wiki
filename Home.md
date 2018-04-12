@@ -29,7 +29,7 @@
 * Hamamatsu.rb#87: 2018/05/09(水)
   * [[参加者募集(Doorkeeper)|https://hmrb.doorkeeper.jp/events/xxxxx]] (作成中)
   * 内容: [[「プロを目指す人のためのRuby入門」|https://ruby-book.jnito.com/]] 読書会 
-    * 2.7(FizzBuzz), 2.11~3章
+    * 2.7(FizzBuzz), 2.11~3章 を予定
   * 場所： エアーズ株式会社 浜松オフィス
     * [[静岡県浜松市中区伝馬町312-32 浜松シティビル7F|https://goo.gl/maps/WbyuKiTjVSy]]
   * 会費: 無料
