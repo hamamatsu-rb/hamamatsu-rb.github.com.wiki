@@ -30,7 +30,7 @@
 * Hamamatsu.rb#88: 2018/06/13(水)
   * [[参加者募集(Doorkeeper)|https://hmrb.doorkeeper.jp/events/74363]] (募集中)
   * 内容: [[「プロを目指す人のためのRuby入門」|https://ruby-book.jnito.com/]] 読書会 
-    * 3.xx~ を予定
+    * 4.1～4.6 を予定。事前に読んできてください(4.6の課題もチャレンジしてきてください)
   * 場所： エアーズ株式会社 浜松オフィス
     * [[静岡県浜松市中区伝馬町312-32 浜松シティビル7F|https://goo.gl/maps/WbyuKiTjVSy]]
   * 会費: 無料
