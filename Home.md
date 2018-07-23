@@ -28,7 +28,7 @@
 毎月第2水曜日の19:00から約2時間の勉強会を定期的に開催しています。
 
 * Hamamatsu.rb#90: 2018/08/08(水)
-  * [[参加者募集(Doorkeeper)|https://hmrb.doorkeeper.jp/events/XXXXX]] (準備中)
+  * [[参加者募集(Doorkeeper)|https://hmrb.doorkeeper.jp/events/77613]] (募集中)
   * 内容: [[「プロを目指す人のためのRuby入門」|https://ruby-book.jnito.com/]] 読書会 
     * 5章を予定。事前に読んできてください(例題:長さの単位変換プログラムもぜひトライ)
   * 場所： エアーズ株式会社 浜松オフィス
