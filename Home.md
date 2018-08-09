@@ -34,7 +34,7 @@
   * 場所： エアーズ株式会社 浜松オフィス
     * [[静岡県浜松市中区伝馬町312-32 浜松シティビル7F|https://goo.gl/maps/WbyuKiTjVSy]]
   * 会費: 無料
-  * 協賛: エアーズ株式会社様(会場およびDoorkeeper費)
+  * 協賛: [[エアーズ株式会社|http://www.airs.co.jp/]]様 (会場およびDoorkeeper費)
   * [[議事録(91)]]
 
 * Hamamatsu.rb#90: 2018/08/08(水)
