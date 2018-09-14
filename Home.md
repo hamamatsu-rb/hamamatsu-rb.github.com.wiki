@@ -27,8 +27,18 @@
 
 毎月第2水曜日の19:00から約2時間の勉強会を定期的に開催しています。
 
+* Hamamatsu.rb#92: 2018/10/10(水)
+  * [[参加者募集(Doorkeeper)|https://hmrb.doorkeeper.jp/events/xxxxx]] (作成中)
+  * 内容: [[「プロを目指す人のためのRuby入門」|https://ruby-book.jnito.com/]] 読書会 
+    * 7章「クラスの作成を理解する」の7.5までを予定。事前に読んできてください
+  * 場所： エアーズ株式会社 浜松オフィス
+    * [[静岡県浜松市中区伝馬町312-32 浜松シティビル7F|https://goo.gl/maps/WbyuKiTjVSy]]
+  * 会費: 無料
+  * 協賛: [[エアーズ株式会社|http://www.airs.co.jp/]]様 (会場およびDoorkeeper費)
+  * [[議事録(92)]]
+
 * Hamamatsu.rb#91: 2018/09/12(水)
-  * [[参加者募集(Doorkeeper)|https://hmrb.doorkeeper.jp/events/78545]] (募集中)
+  * [[参加者募集(Doorkeeper)|https://hmrb.doorkeeper.jp/events/78545]] (終了) 参加者10名
   * 内容: [[「プロを目指す人のためのRuby入門」|https://ruby-book.jnito.com/]] 読書会 
     * 6章「正規表現を理解する」を予定。事前に読んできてください
   * 場所： エアーズ株式会社 浜松オフィス
