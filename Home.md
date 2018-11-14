@@ -27,8 +27,6 @@
 
 毎月第2水曜日の19:00から約2時間の勉強会を定期的に開催しています。
 
-https://hamamatsu-it.connpass.com/event/105172/」
-
 * Hamamatsu.rb#95: 2019/01/未定
   * 新年会/LT大会等検討中です
 
