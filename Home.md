@@ -27,12 +27,17 @@
 
 毎月第2水曜日の19:00から約2時間の勉強会を定期的に開催しています。
 
-* Hamamatsu.rb#95: 2019/01/未定
-  * 新年会/LT大会等検討中です
+* Hamamatsu.rb#95: 2019/01/23(水)
+  * [[参加者募集(Doorkeeper)|https://hmrb.doorkeeper.jp/events/85470]] (募集中)
+  * 内容: 新年会
+  * 場所: 中国料理 揚州厨房(ようしゅうちゅうぼう)
+    * [[静岡県浜松市中区板屋町111-2 アクトシティ地下レストラン街|https://goo.gl/maps/Zi5q6z5d2ry]]
+  * 会費: 3480円(食べ飲み放題のコースです)
+  * 協賛: [[エアーズ株式会社|http://www.airs.co.jp/]]様 (Doorkeeper費)
 
 * Hamamatsu.rb#94: 2018/12/01(土)
   * 第5回 浜松IT合同勉強会2018 として実施します
-  * [[参加者募集(Connpass)|https://hamamatsu-it.connpass.com/event/105172/]] 
+  * [[参加者募集(Connpass)|https://hamamatsu-it.connpass.com/event/105172/]] (終了) 参加者37名
   * 内容: LT大会
   * 場所: [[はままつトライアルオフィス|https://hamamatsu-trialoffice.info/]]
     * [[浜松市中区鍛冶町100-1 ザザシティ浜松中央館4階|https://goo.gl/maps/pnBn67Zo7fq]]
