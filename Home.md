@@ -562,7 +562,7 @@
   * [[議事録(18)]]
 
 * Hamamatsu.rb#17: 2012年7月18日
-  * [[参加者募集(ATND)|http://atnd.org/events/30261]](終了)出席者12名
+  * [[参加者募集(ATND)|http://atnd.org/events/30261]] (終了)出席者12名
   * [[Group Talk(6)]]
   * [[議事録(17)]]
 
