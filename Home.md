@@ -567,84 +567,84 @@
   * [[議事録(17)]]
 
 * Hamamatsu.rb#16: 2012年6月13日
-  * [[参加者募集(ATND)|http://atnd.org/events/29088]](終了)出席者10名
+  * [[参加者募集(ATND)|http://atnd.org/events/29088]] (終了)出席者10名
   * [[Group Talk(5)]]
   * [[議事録(16)]]
 
 * Hamamatsu.rb#15: 2012年5月9日
-  * [[参加者募集(ATND)|http://atnd.org/events/27805]](終了)出席者12名
+  * [[参加者募集(ATND)|http://atnd.org/events/27805]] (終了)出席者12名
   * [[Group Talk(4)]]
   * [[議事録(15)]]
 
 * Hamamatsu.rb#14: 2012年4月11日
-  * [[参加者募集(ATND)|http://atnd.org/events/26881]](終了)出席者20名
+  * [[参加者募集(ATND)|http://atnd.org/events/26881]] (終了)出席者20名
   * [[Group Talk(3)]]
   * [[議事録(14)]]
 
 * Hamamatsu.rb#13: 2012年3月10日
-  * [[参加者募集(ATND)|http://atnd.org/events/25309]](終了)出席者13名
+  * [[参加者募集(ATND)|http://atnd.org/events/25309]] (終了)出席者13名
   * [[Group Talk(2)]]
   * [[議事録(13)]]
 
 * Hamamatsu.rb#12: 2012年2月8日
-  * [[参加者募集(ATND)|http://atnd.org/events/24192]](終了)出席者15名
+  * [[参加者募集(ATND)|http://atnd.org/events/24192]] (終了)出席者15名
   * [[Group Talk(1)]]
   * [[議事録(12)]]
 
 * Hamamatsu.rb#11: 2012年1月11日
-  * [[参加者募集(ATND)|http://atnd.org/events/23216]](終了)出席者21名
+  * [[参加者募集(ATND)|http://atnd.org/events/23216]] (終了)出席者21名
   * [[Ruby逆引きレシピ232(2)]]
   * [[議事録(11)]]
 
 * Hamamatsu.rb#10: 2011年12月07日
-  * [[参加者募集(ATND)|http://atnd.org/events/21943]](終了)出席者17名
+  * [[参加者募集(ATND)|http://atnd.org/events/21943]] (終了)出席者17名
   * [[Ruby逆引きレシピ232(1)]]
   * [[議事録(10)]]
 
 * Hamamatsu.rb#9: 2011年11月09日
-  * [[参加者募集(ATND)|http://atnd.org/events/20929]](終了)出席者13名
+  * [[参加者募集(ATND)|http://atnd.org/events/20929]] (終了)出席者13名
   * [[第9章 安全なメタプログラミング]]
   * [[今後のテーマ相談(2011/11/09)]]
   * [[議事録(9)]]
 
 * Hamamatsu.rb#8: 2011年10月12日
-  * [[参加者募集(ATND)|http://atnd.org/events/20189]](終了) 出席者11名
+  * [[参加者募集(ATND)|http://atnd.org/events/20189]] (終了) 出席者11名
   * [[第7章 ActiveRecordの設計]]
   * [[第8章 ActiveRecordの中身]]
   * [[議事録(8)]]
 
 * Hamamatsu.rb#7: 2011年9月14日
-  * [[参加者募集(ATND)|http://atnd.org/events/19051]](終了) 出席者13名
+  * [[参加者募集(ATND)|http://atnd.org/events/19051]] (終了) 出席者13名
   * [[第5章 金曜日: コードを記述するコード]]
   * [[議事録(7)]]
 
 * Hamamatsu.rb#6: 2011年8月10日
-  * [[参加者募集(ATND)|http://atnd.org/events/18256]](終了)出席者12名
+  * [[参加者募集(ATND)|http://atnd.org/events/18256]] (終了)出席者12名
   * [[第5章 金曜日: コードを記述するコード]]
   * [[議事録(6)]]
 
 * Hamamatsu.rb#5: 2011年7月13日
-  * [[参加者募集(ATND)|http://atnd.org/events/16961]](終了) 出席者16名
+  * [[参加者募集(ATND)|http://atnd.org/events/16961]] (終了) 出席者16名
   * [[RubyKaigi Advent Calendar 2011|http://rubykaigi.org/2011/ja/advent_calendar]]協賛イベント
   * [[第4章 木曜日: クラス定義]]
   * [[議事録(5)]]
 
 * Hamamatsu.rb#4: 2011年6月8日
-  * [[参加者募集(ATND)|http://atnd.org/events/15854]](終了) 出席者17名
+  * [[参加者募集(ATND)|http://atnd.org/events/15854]] (終了) 出席者17名
   * [[第3章 水曜日: ブロック]]
   * [[議事録(4)]]
 
 * Hamamatsu.rb#3: 2011年5月11日
-  * [[参加者募集(ATND)|http://atnd.org/events/15185]](終了) 出席者12名
+  * [[参加者募集(ATND)|http://atnd.org/events/15185]] (終了) 出席者12名
   * [[議事録(3)]]
 
 * Hamamatsu.rb#2: 2011年4月13日
-  * [[参加者募集(ATND)|http://atnd.org/events/14028]](終了) 出席者15名
+  * [[参加者募集(ATND)|http://atnd.org/events/14028]] (終了) 出席者15名
   * 議事録(2)→[[第1章 月曜日: オブジェクトモデル]]
 
 * Hamamatsu.rb#1: 2011年3月9日
   * Kickoff
-  * [[参加者募集(ATND)|http://atnd.org/events/13235]](終了) 出席者15名
+  * [[参加者募集(ATND)|http://atnd.org/events/13235]] (終了) 出席者15名
   * [[Hamamatsu.rb#1 2011.03.09 - a set on Flickr|http://www.flickr.com/photos/bigmac/sets/72157626236654358/}]]
 
 ## 勉強会/発表資料
