@@ -27,8 +27,18 @@
 
 毎月第2水曜日の19:00から約2時間の勉強会を定期的に開催しています。
 
+* Hamamatsu.rb#96: 2019/02/13(水)
+  * [[参加者募集(Doorkeeper)|https://hmrb.doorkeeper.jp/events/86347]] (参加者募集中)
+  * 内容: [[「プロを目指す人のためのRuby入門」|https://ruby-book.jnito.com/]] 読書会 
+    * 8章「モジュールを理解する」の最後までを予定。事前に読んできてください
+  * 場所： エアーズ株式会社 浜松オフィス
+    * [[静岡県浜松市中区伝馬町312-32 浜松シティビル7F|https://goo.gl/maps/WbyuKiTjVSy]]
+  * 会費: 無料
+  * 協賛: [[エアーズ株式会社|http://www.airs.co.jp/]]様 (会場およびDoorkeeper費)
+  * [[議事録(96)]]
+
 * Hamamatsu.rb#95: 2019/01/23(水)
-  * [[参加者募集(Doorkeeper)|https://hmrb.doorkeeper.jp/events/85470]] (募集中)
+  * [[参加者募集(Doorkeeper)|https://hmrb.doorkeeper.jp/events/85470]] (終了) 参加者7名
   * 内容: 新年会
   * 場所: 中国料理 揚州厨房(ようしゅうちゅうぼう)
     * [[静岡県浜松市中区板屋町111-2 アクトシティ地下レストラン街|https://goo.gl/maps/Zi5q6z5d2ry]]
