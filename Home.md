@@ -28,7 +28,7 @@
 毎月第2水曜日の19:00から約2時間の勉強会を定期的に開催しています。
 
 * Hamamatsu.rb#100: 2019/06/12(水)
-  * [[参加者募集(Doorkeeper)|https://hmrb.doorkeeper.jp/events/XXXXX]] (準備中)
+  * [[参加者募集(Doorkeeper)|https://hmrb.doorkeeper.jp/events/92137]] (募集中)
   * 内容: [[「プロを目指す人のためのRuby入門」|https://ruby-book.jnito.com/]] 読書会 
     * 100th Anniversary Special で通常通り読書会
     * 12章「Rubyに関するその他のトピック」の最後までを予定。事前に読んできてください
