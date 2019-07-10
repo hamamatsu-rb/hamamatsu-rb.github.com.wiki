@@ -7,6 +7,7 @@
   - https://qiita.com/sanopi/items/916a72a36f22f262db3b#tennis
 - 国際電話番号変換
   - 090XXXXXXXX => +81-90XXXXXXXX
+- オレオレDSL
 
 ## タイマー
 
