@@ -31,7 +31,7 @@
 
 * Hamamatsu.rb#101: 2019/07/10(水)
   * [[参加者募集(Doorkeeper)|https://hmrb.doorkeeper.jp/events/93686]] (参加者募集中)
-  * 内容: モブプログラミング 2nd season
+  * 内容: [[モブプログラミング2nd-Season]]
     * グループでひとつのプログラムを開発します。簡単なものから始める予定です。
   * 場所： エアーズ株式会社 浜松オフィス
     * [[静岡県浜松市中区伝馬町312-32 浜松シティビル7F|https://goo.gl/maps/WbyuKiTjVSy]]
