@@ -29,8 +29,18 @@
 
 毎月第2水曜日の19:00から約2時間の勉強会を定期的に開催しています。
 
+* Hamamatsu.rb#104: 2019/10/09(水)
+  * [[参加者募集(Doorkeeper)|https://hmrb.doorkeeper.jp/events/97827]] (参加者募集中)
+  * 内容: [[モブプログラミング2nd-Season]] 第4回
+    * グループでひとつのプログラムを開発します。簡単な練習問題から取り組んでいます。
+  * 場所： エアーズ株式会社 浜松オフィス
+    * [[静岡県浜松市中区伝馬町312-32 浜松シティビル7F|https://goo.gl/maps/WbyuKiTjVSy]]
+  * 会費: 無料
+  * 協賛: [[エアーズ株式会社|http://www.airs.co.jp/]]様 (会場およびDoorkeeper費)
+  * [[議事録(104)]]
+
 * Hamamatsu.rb#103: 2019/09/11(水)
-  * [[参加者募集(Doorkeeper)|https://hmrb.doorkeeper.jp/events/95995]] (参加者募集中)
+  * [[参加者募集(Doorkeeper)|https://hmrb.doorkeeper.jp/events/95995]] (終了) 参加者6名
   * 内容: [[モブプログラミング2nd-Season]] 第3回
     * グループでひとつのプログラムを開発します。簡単な練習問題から取り組んでいます。
   * 場所： エアーズ株式会社 浜松オフィス
