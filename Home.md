@@ -29,6 +29,15 @@
 
 毎月第2水曜日の19:00から約2時間の勉強会を定期的に開催しています。
 
+* Hamamatsu.rb#105: 2019/12/07(土)
+  * 第5回 浜松IT合同勉強会2019 として実施します
+  * [[参加者募集(Connpass)|https://hamamatsu-it.connpass.com/event/106184/]] (募集中) 
+  * 内容: LT大会
+  * 場所: [[はままつトライアルオフィス|https://hamamatsu-trialoffice.info/]]
+    * [[浜松市中区鍛冶町100-1 ザザシティ浜松中央館4階|https://goo.gl/maps/pnBn67Zo7fq]]
+  * 会費: なし
+  * 懇親会(忘年会)も予定しています。
+
 * Hamamatsu.rb#104: 2019/10/09(水)
   * [[参加者募集(Doorkeeper)|https://hmrb.doorkeeper.jp/events/97827]] (参加者募集中)
   * 内容: [[モブプログラミング2nd-Season]] 第4回
