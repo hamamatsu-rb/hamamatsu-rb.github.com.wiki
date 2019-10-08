@@ -36,7 +36,7 @@
   * 場所: [[はままつトライアルオフィス|https://hamamatsu-trialoffice.info/]]
     * [[浜松市中区鍛冶町100-1 ザザシティ浜松中央館4階|https://goo.gl/maps/pnBn67Zo7fq]]
   * 会費: なし
-  * 懇親会(忘年会)も予定しています。
+  * 勉強会の後に[[浜松IT合同忘年会2019|https://hamamatsu-it.connpass.com/event/150633/]] も開催します
 
 * Hamamatsu.rb#104: 2019/10/09(水)
   * [[参加者募集(Doorkeeper)|https://hmrb.doorkeeper.jp/events/97827]] (参加者募集中)
