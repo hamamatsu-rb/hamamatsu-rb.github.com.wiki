@@ -29,7 +29,7 @@
 
 毎月第2水曜日の19:00から約2時間の勉強会を定期的に開催しています。
 
-* Hamamatsu.rb#105: 2019/12/07(土)
+* Hamamatsu.rb#106: 2019/12/07(土)
   * 第5回 浜松IT合同勉強会2019 として実施します
   * [[参加者募集(Connpass)|https://hamamatsu-it.connpass.com/event/106184/]] (募集中) 
   * 内容: LT大会
@@ -38,10 +38,21 @@
   * 会費: なし
   * 勉強会の後に[[浜松IT合同忘年会2019|https://hamamatsu-it.connpass.com/event/150633/]] も開催します
 
+* Hamamatsu.rb#105: 2019/11/13(水)
+  * [[参加者募集(Doorkeeper)|https://hmrb.doorkeeper.jp/events/xxx]] (準備中)
+  * 内容: [[モブプログラミング2nd-Season]] 第5回
+    * グループでひとつのプログラムを開発します。簡単な練習問題から取り組んでいます。
+  * 場所： エアーズ株式会社 浜松オフィス
+    * [[静岡県浜松市中区伝馬町312-32 浜松シティビル7F|https://goo.gl/maps/WbyuKiTjVSy]]
+  * 会費: 無料
+  * 協賛: [[エアーズ株式会社|http://www.airs.co.jp/]]様 (会場およびDoorkeeper費)
+  * [[議事録(105)]]
+
 * Hamamatsu.rb#104: 2019/10/09(水)
-  * [[参加者募集(Doorkeeper)|https://hmrb.doorkeeper.jp/events/97827]] (参加者募集中)
+  * [[参加者募集(Doorkeeper)|https://hmrb.doorkeeper.jp/events/97827]] (終了) 参加者3名
   * 内容: [[モブプログラミング2nd-Season]] 第4回
     * グループでひとつのプログラムを開発します。簡単な練習問題から取り組んでいます。
+    * Programmin Party
   * 場所： エアーズ株式会社 浜松オフィス
     * [[静岡県浜松市中区伝馬町312-32 浜松シティビル7F|https://goo.gl/maps/WbyuKiTjVSy]]
   * 会費: 無料
