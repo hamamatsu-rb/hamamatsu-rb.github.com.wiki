@@ -39,7 +39,7 @@
   * 勉強会の後に[[浜松IT合同忘年会2019|https://hamamatsu-it.connpass.com/event/150633/]] も開催します
 
 * Hamamatsu.rb#105: 2019/11/13(水)
-  * [[参加者募集(Doorkeeper)|https://hmrb.doorkeeper.jp/events/xxx]] (準備中)
+  * [[参加者募集(Doorkeeper)|https://hmrb.doorkeeper.jp/events/99161]] (募集中)
   * 内容: [[モブプログラミング2nd-Season]] 第5回
     * グループでひとつのプログラムを開発します。簡単な練習問題から取り組んでいます。
   * 場所： エアーズ株式会社 浜松オフィス
