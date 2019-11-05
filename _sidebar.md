@@ -1,5 +1,6 @@
 * [Home](https://github.com/hamamatsu-rb/hamamatsu-rb.github.com/wiki)
 
+* [[【WIP】参加のしおり 2019]]
 * [[参加のしおり2015]]
 * [[ポジションペーパー]]
 
