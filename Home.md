@@ -30,17 +30,26 @@
 
 毎月第2水曜日の19:00から約2時間の勉強会を定期的に開催しています。
 
+* Hamamatsu.rb#107: 2020/01/08(水)
+  * [[参加者募集(Doorkeeper)|https://hmrb.doorkeeper.jp/events/xxxxx]] (準備中)
+  * 内容: 新年会 + 未定
+  * 場所: 未定
+  * 会費: 未定
+  * 協賛: [[エアーズ株式会社|http://www.airs.co.jp/]]様 (会場およびDoorkeeper費)
+  * [[議事録(107)]]
+  * 日付のみ確定しています。
+
 * Hamamatsu.rb#106: 2019/12/07(土)
   * 第5回 浜松IT合同勉強会2019 として実施します
   * [[参加者募集(Connpass)|https://hamamatsu-it.connpass.com/event/106184/]] (募集中) 
   * 内容: LT大会
-  * 場所: [[はままつトライアルオフィス|https://hamamatsu-trialoffice.info/]]
-    * [[浜松市中区鍛冶町100-1 ザザシティ浜松中央館4階|https://goo.gl/maps/pnBn67Zo7fq]]
+  * 場所: [[Any|https://www.any-h.jp/]] (変更されました)
+    * [[静岡県浜松市中区千歳町91-1|https://goo.gl/maps/ZHHAJgg5qHNzFTz26]]
   * 会費: なし
   * 勉強会の後に[[浜松IT合同忘年会2019|https://hamamatsu-it.connpass.com/event/150633/]] も開催します
 
 * Hamamatsu.rb#105: 2019/11/13(水)
-  * [[参加者募集(Doorkeeper)|https://hmrb.doorkeeper.jp/events/99161]] (募集中)
+  * [[参加者募集(Doorkeeper)|https://hmrb.doorkeeper.jp/events/99161]] (終了) 参加者8名
   * 内容: [[モブプログラミング2nd-Season]] 第5回
     * グループでひとつのプログラムを開発します。簡単な練習問題から取り組んでいます。
   * 場所： エアーズ株式会社 浜松オフィス
