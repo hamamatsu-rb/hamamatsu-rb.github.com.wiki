@@ -31,7 +31,7 @@
 毎月第2水曜日の19:00から約2時間の勉強会を定期的に開催しています。
 
 * Hamamatsu.rb#107: 2020/01/08(水)
-  * [[参加者募集(Doorkeeper)|https://hmrb.doorkeeper.jp/events/101759]] (詳細準備中)
+  * [[参加者募集(Doorkeeper)|https://hmrb.doorkeeper.jp/events/101761]] (募集中)
   * 内容: 新年会 + 未定
   * 場所: 未定
   * 会費: 未定
