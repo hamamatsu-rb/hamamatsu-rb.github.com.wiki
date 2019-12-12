@@ -31,7 +31,7 @@
 毎月第2水曜日の19:00から約2時間の勉強会を定期的に開催しています。
 
 * Hamamatsu.rb#107: 2020/01/08(水)
-  * [[参加者募集(Doorkeeper)|https://hmrb.doorkeeper.jp/events/xxxxx]] (準備中)
+  * [[参加者募集(Doorkeeper)|https://hmrb.doorkeeper.jp/events/101759]] (詳細準備中)
   * 内容: 新年会 + 未定
   * 場所: 未定
   * 会費: 未定
@@ -41,7 +41,7 @@
 
 * Hamamatsu.rb#106: 2019/12/07(土)
   * 第5回 浜松IT合同勉強会2019 として実施します
-  * [[参加者募集(Connpass)|https://hamamatsu-it.connpass.com/event/106184/]] (募集中) 
+  * [[参加者募集(Connpass)|https://hamamatsu-it.connpass.com/event/106184/]] (終了) 参加者35名
   * 内容: LT大会
   * 場所: [[Any|https://www.any-h.jp/]] (変更されました)
     * [[静岡県浜松市中区千歳町91-1|https://goo.gl/maps/ZHHAJgg5qHNzFTz26]]
