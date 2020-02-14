@@ -30,8 +30,28 @@
 
 毎月第2水曜日の19:00から約2時間の勉強会を定期的に開催しています。
 
+* Hamamatsu.rb#109: 2020/03/11(水)
+  * [[参加者募集(Doorkeeper)|https://hmrb.doorkeeper.jp/events/104234]]  (参加者募集中)
+  * 内容: Ruby 2.7 機能(2)
+  * 場所： エアーズ株式会社 浜松オフィス
+    * [[静岡県浜松市中区伝馬町312-32 浜松シティビル7F|https://goo.gl/maps/WbyuKiTjVSy]]
+  * 会費: 無料
+  * 協賛: [[エアーズ株式会社|http://www.airs.co.jp/]]様 (会場およびDoorkeeper費)
+  * [[議事録(109)]]
+
+
+* Hamamatsu.rb#108: 2020/02/12(水)
+  * [[参加者募集(Doorkeeper)|https://hmrb.doorkeeper.jp/events/102591]] (終了) 参加者6名
+  * 内容: Ruby 2.7 機能
+  * 場所： エアーズ株式会社 浜松オフィス
+    * [[静岡県浜松市中区伝馬町312-32 浜松シティビル7F|https://goo.gl/maps/WbyuKiTjVSy]]
+  * 会費: 無料
+  * 協賛: [[エアーズ株式会社|http://www.airs.co.jp/]]様 (会場およびDoorkeeper費)
+  * [[議事録(108)]]
+
+
 * Hamamatsu.rb#107: 2020/01/08(水)
-  * [[参加者募集(Doorkeeper)|https://hmrb.doorkeeper.jp/events/101761]] (募集中)
+  * [[参加者募集(Doorkeeper)|https://hmrb.doorkeeper.jp/events/101761]] (終了) 参加者7名
   * 内容: 新年会 -- 新年を祝いつつ、今年の技術動向、hmrbの活動計画、個人の取り組みなどお話しましょう
   * 場所: [[寿司居酒屋 や台ずし 第一通り駅前町|https://www.hotpepper.jp/strJ001000912/]]
   * 会費: 4000円程度(学生半額)
