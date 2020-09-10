@@ -33,7 +33,7 @@
 * Hamamatsu.rb#116: 2020/10/14(水)
   * [[参加者募集(Doorkeeper)|https://hmrb.doorkeeper.jp/events/111639]]  (募集中)
     * オンライン開催です
-  * 内容: 課題コーディング
+  * 内容: 競技プログラミング課題#2
   * 会費: 無料
   * 協賛: [[エアーズ株式会社|http://www.airs.co.jp/]]様 (会場およびDoorkeeper費)
   * [[議事録(116)]]
@@ -41,7 +41,7 @@
 * Hamamatsu.rb#115: 2020/09/09(水)
   * [[参加者募集(Doorkeeper)|https://hmrb.doorkeeper.jp/events/110596]]  (終了) 参加者九名
     * オンライン開催です
-  * 内容: 課題コーディング(仮)
+  * 内容: 競技プログラミング課題#1
   * 会費: 無料
   * 協賛: [[エアーズ株式会社|http://www.airs.co.jp/]]様 (会場およびDoorkeeper費)
   * [[議事録(115)]]
