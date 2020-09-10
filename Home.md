@@ -30,13 +30,22 @@
 
 毎月第2水曜日の19:00から約2時間の勉強会を定期的に開催しています。
 
+* Hamamatsu.rb#116: 2020/10/14(水)
+  * [[参加者募集(Doorkeeper)|https://hmrb.doorkeeper.jp/events/111639]]  (募集中)
+    * オンライン開催です
+  * 内容: 課題コーディング
+  * 会費: 無料
+  * 協賛: [[エアーズ株式会社|http://www.airs.co.jp/]]様 (会場およびDoorkeeper費)
+  * [[議事録(116)]]
+
 * Hamamatsu.rb#115: 2020/09/09(水)
-  * [[参加者募集(Doorkeeper)|https://hmrb.doorkeeper.jp/events/110596]]  (募集中)
+  * [[参加者募集(Doorkeeper)|https://hmrb.doorkeeper.jp/events/110596]]  (終了) 参加者九名
     * オンライン開催です
   * 内容: 課題コーディング(仮)
   * 会費: 無料
   * 協賛: [[エアーズ株式会社|http://www.airs.co.jp/]]様 (会場およびDoorkeeper費)
   * [[議事録(115)]]
+
 
 * Hamamatsu.rb#114: 2020/08/05(水)
   * 第2水曜はお盆休み期間になるため、第1水曜日になっています。ご注意ください
