@@ -30,8 +30,17 @@
 
 毎月第2水曜日の19:00から約2時間の勉強会を定期的に開催しています。
 
+* Hamamatsu.rb#117: 2020/11/11(水)
+  * [[参加者募集(Doorkeeper)|https://hmrb.doorkeeper.jp/events/XXXXXXXX]]  (準備中)
+    * オンライン開催です
+  * 内容: 競技プログラミング課題#3
+    * https://yukicoder.me/
+  * 会費: 無料
+  * 協賛: [[エアーズ株式会社|http://www.airs.co.jp/]]様 (会場およびDoorkeeper費)
+  * [[議事録(117)]]
+
 * Hamamatsu.rb#116: 2020/10/14(水)
-  * [[参加者募集(Doorkeeper)|https://hmrb.doorkeeper.jp/events/111639]]  (募集中)
+  * [[参加者募集(Doorkeeper)|https://hmrb.doorkeeper.jp/events/111639]]  (終了) 参加者11名
     * オンライン開催です
   * 内容: 競技プログラミング課題#2
   * 会費: 無料
