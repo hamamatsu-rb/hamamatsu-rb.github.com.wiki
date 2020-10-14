@@ -48,7 +48,7 @@
   * [[議事録(116)]]
 
 * Hamamatsu.rb#115: 2020/09/09(水)
-  * [[参加者募集(Doorkeeper)|https://hmrb.doorkeeper.jp/events/110596]]  (終了) 参加者九名
+  * [[参加者募集(Doorkeeper)|https://hmrb.doorkeeper.jp/events/110596]]  (終了) 参加者9名
     * オンライン開催です
   * 内容: 競技プログラミング課題#1
   * 会費: 無料
