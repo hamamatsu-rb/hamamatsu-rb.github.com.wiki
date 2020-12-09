@@ -37,7 +37,7 @@
     * https://yukicoder.me/ など
   * 会費: 無料
   * 協賛: [[エアーズ株式会社|http://www.airs.co.jp/]]様 (Doorkeeper費)
-  * 議事録(118)予定地
+  * [[議事録(118)]]
 
 * Hamamatsu.rb#117: 2020/11/11(水)
   * [[参加者募集(Doorkeeper)|https://hmrb.doorkeeper.jp/events/112982]]  (終了) 参加者8名
