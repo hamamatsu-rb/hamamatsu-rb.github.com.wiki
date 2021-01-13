@@ -30,14 +30,34 @@
 
 毎月第2水曜日の19:00から約2時間の勉強会を定期的に開催しています。
 
+
+* Hamamatsu.rb#120: 2021/02/10(水)
+  * [[参加者募集(Doorkeeper)|https://hmrb.doorkeeper.jp/events/xxxxx]]  (準備中)
+    * オンライン開催です
+  * 内容: About Ruby 3.0 
+  * 会費: 無料
+  * 協賛: [[エアーズ株式会社|http://www.airs.co.jp/]]様 (Doorkeeper費)
+  * [[議事録(120)]]
+
+* Hamamatsu.rb#119: 2021/01/13(水)
+  * [[参加者募集(Doorkeeper)|https://hmrb.doorkeeper.jp/events/115508]]  (終了) 参加者7名
+    * オンライン開催です
+  * 内容: オンライン新年会
+  * 会費: 無料
+  * 協賛: [[エアーズ株式会社|http://www.airs.co.jp/]]様 (Doorkeeper費)
+  * [[議事録(119)]]
+
+
+
 * Hamamatsu.rb#118: 2020/12/09(水)
-  * [[参加者募集(Doorkeeper)|https://hmrb.doorkeeper.jp/events/114164]]  (募集中)
+  * [[参加者募集(Doorkeeper)|https://hmrb.doorkeeper.jp/events/114164]]  (終了) 参加者7
     * オンライン開催です
   * 内容: 競技プログラミング課題#4
     * https://yukicoder.me/ など
   * 会費: 無料
   * 協賛: [[エアーズ株式会社|http://www.airs.co.jp/]]様 (Doorkeeper費)
   * [[議事録(118)]]
+
 
 * Hamamatsu.rb#117: 2020/11/11(水)
   * [[参加者募集(Doorkeeper)|https://hmrb.doorkeeper.jp/events/112982]]  (終了) 参加者8名
