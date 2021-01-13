@@ -32,7 +32,7 @@
 
 
 * Hamamatsu.rb#120: 2021/02/10(水)
-  * [[参加者募集(Doorkeeper)|https://hmrb.doorkeeper.jp/events/xxxxx]]  (準備中)
+  * [[参加者募集(Doorkeeper)|https://hmrb.doorkeeper.jp/events/116451]]  (募集中)
     * オンライン開催です
   * 内容: About Ruby 3.0 
   * 会費: 無料
@@ -46,8 +46,6 @@
   * 会費: 無料
   * 協賛: [[エアーズ株式会社|http://www.airs.co.jp/]]様 (Doorkeeper費)
   * [[議事録(119)]]
-
-
 
 * Hamamatsu.rb#118: 2020/12/09(水)
   * [[参加者募集(Doorkeeper)|https://hmrb.doorkeeper.jp/events/114164]]  (終了) 参加者7
