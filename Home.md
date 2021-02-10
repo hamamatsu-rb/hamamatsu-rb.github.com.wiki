@@ -30,9 +30,16 @@
 
 毎月第2水曜日の19:00から約2時間の勉強会を定期的に開催しています。
 
+* Hamamatsu.rb#121: 2021/03/10(水)
+  * [[参加者募集(Doorkeeper)|https://hmrb.doorkeeper.jp/events/118209]]  (募集中)
+    * オンライン開催です
+  * 内容: [Ruby 3のパターンマッチング応用(1)ポーカーゲーム(翻訳)](https://techracho.bpsinc.jp/hachi8833/2021_02_04/103766)
+  * 会費: 無料
+  * 協賛: [[エアーズ株式会社|http://www.airs.co.jp/]]様 (Doorkeeper費)
+  * [[議事録(121)]]
 
 * Hamamatsu.rb#120: 2021/02/10(水)
-  * [[参加者募集(Doorkeeper)|https://hmrb.doorkeeper.jp/events/116451]]  (募集中)
+  * [[参加者募集(Doorkeeper)|https://hmrb.doorkeeper.jp/events/116451]]  (終了) 参加者7名
     * オンライン開催です
   * 内容: About Ruby 3.0 
   * 会費: 無料
