@@ -30,8 +30,16 @@
 
 毎月第2水曜日の19:00から約2時間の勉強会を定期的に開催しています。
 
+* Hamamatsu.rb#122: 2021/05/12(水)
+  * [[参加者募集(Doorkeeper)|https://hmrb.doorkeeper.jp/events/120774]]  (終了)
+    * オンライン開催です
+  * 内容: Ruby 3.0 - ractor
+  * 会費: 無料
+  * 協賛: [[エアーズ株式会社|http://www.airs.co.jp/]]様 (Doorkeeper費)
+  * [[議事録(123)]]
+
 * Hamamatsu.rb#122: 2021/04/14(水)
-  * [[参加者募集(Doorkeeper)|https://hmrb.doorkeeper.jp/events/120314]]  (募集中)
+  * [[参加者募集(Doorkeeper)|https://hmrb.doorkeeper.jp/events/120314]]  (終了)
     * オンライン開催です
   * 内容: Ruby 3.0
   * 会費: 無料
