@@ -30,6 +30,14 @@
 
 毎月第2水曜日の19:00から約2時間の勉強会を定期的に開催しています。
 
+* Hamamatsu.rb#125: 2021/07/14(水)
+  * [[参加者募集(Doorkeeper)|https://hmrb.doorkeeper.jp/events/123457]]  (募集中)
+    * オンライン開催です
+  * 内容: テーマサイコロ
+  * 会費: 無料
+  * 協賛: [[エアーズ株式会社|http://www.airs.co.jp/]]様 (Doorkeeper費)
+  * [[議事録(125)]]
+
 * Hamamatsu.rb#124: 2021/06/09(水)
   * [[参加者募集(Doorkeeper)|https://hmrb.doorkeeper.jp/events/122689]]  (終了) 参加者6名
     * オンライン開催です
