@@ -44,7 +44,7 @@
   * 内容: フリーテーマ
   * 会費: 無料
   * 協賛: [[エアーズ株式会社|http://www.airs.co.jp/]]様 (Doorkeeper費)
-  * [[議事録(130)|https://hackmd.io/ObiiL0MpQkaItu5ZovTytw?view]]
+  * [[議事録(130)]]
 
 
 
