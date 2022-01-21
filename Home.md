@@ -43,7 +43,7 @@
   * 内容: 新年会
   * 会費: 無料
   * 協賛: [[エアーズ株式会社|http://www.airs.co.jp/]]様 (Doorkeeper費)
-  * [[議事録(131)|https://hackmd.io/@UUwp7Z9-R52wh9oJn8eJ5Q/HycHx6W9Y]]
+  * [[議事録(131)]]
 
 
 
