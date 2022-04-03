@@ -43,7 +43,8 @@
     * geokit-gemなど試しました
   * 会費: 無料
   * 協賛: [[エアーズ株式会社|http://www.airs.co.jp/]]様 (Doorkeeper費)
-  * [[議事録(133)|https://hackmd.io/@UUwp7Z9-R52wh9oJn8eJ5Q/Syf_pOEkc/edit]]
+  * [[議事録(133)]]
+  * [[議事録(133)HackMD|https://hackmd.io/@UUwp7Z9-R52wh9oJn8eJ5Q/Syf_pOEkc/edit]]
 
 * Hamamatsu.rb#132: 2022/02/09(水)
   * [[参加者募集(Doorkeeper)|https://hmrb.doorkeeper.jp/events/132092]]  (終了) 参加者3名
