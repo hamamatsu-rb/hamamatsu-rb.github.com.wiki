@@ -30,8 +30,15 @@
 
 毎月第2水曜日の19:00から約2時間の勉強会を定期的に開催しています。
 
+* Hamamatsu.rb#135: 2022/05/11(水)
+  * [[参加者募集(Doorkeeper)|https://hmrb.doorkeeper.jp/events/136034]]  (募集中)
+    * オンライン開催です
+  * 会費: 無料
+  * 協賛: [[エアーズ株式会社|http://www.airs.co.jp/]]様 (Doorkeeper費)
+  * [[議事録(135)HackMD|https://hackmd.io/xxxxxxxx]] (準備中)
+
 * Hamamatsu.rb#134: 2022/04/13(水)
-  * [[参加者募集(Doorkeeper)|https://hmrb.doorkeeper.jp/events/134430]]  (募集中)
+  * [[参加者募集(Doorkeeper)|https://hmrb.doorkeeper.jp/events/134430]] (終了) 参加者6名
     * オンライン開催です
   * 会費: 無料
   * 協賛: [[エアーズ株式会社|http://www.airs.co.jp/]]様 (Doorkeeper費)
@@ -43,7 +50,6 @@
     * geokit-gemなど試しました
   * 会費: 無料
   * 協賛: [[エアーズ株式会社|http://www.airs.co.jp/]]様 (Doorkeeper費)
-  * [[議事録(133)]]
   * [[議事録(133)HackMD|https://hackmd.io/@UUwp7Z9-R52wh9oJn8eJ5Q/Syf_pOEkc/edit]]
 
 * Hamamatsu.rb#132: 2022/02/09(水)
@@ -51,7 +57,6 @@
     * オンライン開催です
   * 会費: 無料
   * 協賛: [[エアーズ株式会社|http://www.airs.co.jp/]]様 (Doorkeeper費)
-  * [[議事録(132)]]
   * [[議事録(132)HackMD|https://hackmd.io/@UUwp7Z9-R52wh9oJn8eJ5Q/rJfIjllaY]]
 
 * Hamamatsu.rb#131: 2022/01/12(水)
@@ -60,7 +65,6 @@
   * 内容: 新年会
   * 会費: 無料
   * 協賛: [[エアーズ株式会社|http://www.airs.co.jp/]]様 (Doorkeeper費)
-  * [[議事録(131)]]
   * [[議事録(131)HackMD|https://hackmd.io/@UUwp7Z9-R52wh9oJn8eJ5Q/HycHx6W9Y]]
 
 * Hamamatsu.rb#130: 2021/12/08(水)
