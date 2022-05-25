@@ -35,7 +35,7 @@
     * オンライン開催です
   * 会費: 無料
   * 協賛: [[エアーズ株式会社|http://www.airs.co.jp/]]様 (Doorkeeper費)
-  * [[議事録(136)]]
+  * [[議事録(136)|https://hackmd.io/rnDfwxR4RJilLt5mAHwTIg]]
 
 * Hamamatsu.rb#135: 2022/05/11(水)
   * [[参加者募集(Doorkeeper)|https://hmrb.doorkeeper.jp/events/136034]]  (終了) 参加者6名
