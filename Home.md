@@ -35,7 +35,7 @@
     * オンライン開催です
   * 会費: 無料
   * 協賛: [[エアーズ株式会社|http://www.airs.co.jp/]]様 (Doorkeeper費)
-  * [[事前記入||https://hackmd.io/L0sxKEgbSfaqA1hRgatBXw]]
+  * [[事前記入|https://hackmd.io/L0sxKEgbSfaqA1hRgatBXw?edit]]
   * [[議事録(140)]]
 
 * Hamamatsu.rb#139: 2022/09/14(水)
