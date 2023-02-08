@@ -35,7 +35,7 @@
     * オンライン開催です
   * 会費: 無料
   * 協賛: [[エアーズ株式会社|http://www.airs.co.jp/]]様 (Doorkeeper費)
-  * [[事前記入|https://hackmd.io/@UUwp7Z9-R52wh9oJn8eJ5Q/r1EaZzlsj/edit]]
+  * [[事前記入|https://hackmd.io/lZIvvqPxQoSUXVwnpRxaJA]]
   * [[議事録(145)]]
 
 * Hamamatsu.rb#144: 2023/02/08(水)
