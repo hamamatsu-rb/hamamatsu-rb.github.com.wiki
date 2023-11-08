@@ -30,8 +30,15 @@
 
 毎月第2水曜日の19:00から約2時間の勉強会を定期的に開催しています。
 
+* Hamamatsu.rb#153: 2023/11/08(水)
+  * [[参加者募集(Doorkeeper)|https://hmrb.doorkeeper.jp/events/164813]]  (募集中)
+    * オンライン開催です
+  * 会費: 無料
+  * 協賛: [[エアーズ株式会社|http://www.airs.co.jp/]]様 (Doorkeeper費)
+  * [[議事録(153事前記入)|https://hackmd.io/@UUwp7Z9-R52wh9oJn8eJ5Q/BkgdgUBZT/edit]]
+
 * Hamamatsu.rb#152: 2023/10/11(水)
-  * [[参加者募集(Doorkeeper)|https://hmrb.doorkeeper.jp/events/163464]]  (募集中)
+  * [[参加者募集(Doorkeeper)|https://hmrb.doorkeeper.jp/events/163464]]  (終了)
     * オンライン開催です
   * 会費: 無料
   * 協賛: [[エアーズ株式会社|http://www.airs.co.jp/]]様 (Doorkeeper費)
