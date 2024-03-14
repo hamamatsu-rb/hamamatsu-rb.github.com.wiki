@@ -31,11 +31,11 @@
 毎月第2水曜日の19:00から約2時間の勉強会を定期的に開催しています。
 
 * Hamamatsu.rb#157: 2024/3/13(水)
-  * [[参加者募集(Doorkeeper)|https://hmrb.doorkeeper.jp/events/169860]]  (参加募集中)
+  * [[参加者募集(Doorkeeper)|https://hmrb.doorkeeper.jp/events/169860]]  (終了)
     * オンライン開催です
   * 会費: 無料
   * 協賛: [[エアーズ株式会社|http://www.airs.co.jp/]]様 (Doorkeeper費)
-  * [[議事録(157)ネタ募集中|https://hackmd.io/@UUwp7Z9-R52wh9oJn8eJ5Q/SyVySb1hT/edit]]
+  * [[議事録(157)]]
 
 * Hamamatsu.rb#156: 2024/2/14(水)
   * [[参加者募集(Doorkeeper)|https://hmrb.doorkeeper.jp/events/168305]]  (終了)
