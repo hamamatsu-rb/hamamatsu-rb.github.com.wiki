@@ -35,7 +35,7 @@
     * オンライン開催です
   * 会費: 無料
   * 協賛: [[エアーズ株式会社|http://www.airs.co.jp/]]様 (Doorkeeper費)
-  * [[議事録(161)|https://hmrb.doorkeeper.jp/events/174605]]
+  * [[議事録(161)|https://hackmd.io/@UUwp7Z9-R52wh9oJn8eJ5Q/BkKrPJhrR/edit]]
 
 * Hamamatsu.rb#160: 2024/6/12(水)
   * [[参加者募集(Doorkeeper)|https://hmrb.doorkeeper.jp/events/173535]]  (終了)
