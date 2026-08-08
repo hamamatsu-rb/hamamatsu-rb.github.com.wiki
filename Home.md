@@ -37,7 +37,7 @@
   * [[参加者募集(Doorkeeper)|https://hmrb.doorkeeper.jp/events/xxxxxx]]（準備中）
   * 会費: 無料
   * 協賛: [[エアーズ株式会社|http://www.airs.co.jp/]]様 (Doorkeeper費)
-  * [[議事録(187)|https://hackmd.io/@UUwp7Z9-R52wh9oJn8eJ5Q/BJ-CLSEIzg/edit]]
+  * [[議事録(187)ネタ募集中|https://hackmd.io/@UUwp7Z9-R52wh9oJn8eJ5Q/BJ-CLSEIzg/edit]]
 
 * Hamamatsu.rb#186: 2026/8/5(水)
   * [[参加者募集(Doorkeeper)|https://hmrb.doorkeeper.jp/events/198226]]（終了）
